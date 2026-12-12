@@ -1,0 +1,52 @@
+{
+  "name": "@taleemsquare/english-tools",
+  "version": "0.1.0",
+  "description": "Original K-12 reading passages with comprehension questions, plus phonics, vocabulary, grammar and spelling practice with American and British spelling. Runs offline.",
+  "keywords": [
+    "reading-comprehension",
+    "english-learning",
+    "phonics",
+    "grammar",
+    "spelling",
+    "vocabulary",
+    "education",
+    "k12",
+    "homeschooling",
+    "typescript"
+  ],
+  "license": "MIT",
+  "author": "TaleemSquare (https://taleemsquare.com)",
+  "homepage": "https://github.com/taleemsquare/k12-learning-tools/tree/main/packages/english-tools#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/taleemsquare/k12-learning-tools.git",
+    "directory": "packages/english-tools"
+  },
+  "bugs": {
+    "url": "https://github.com/taleemsquare/k12-learning-tools/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "LICENSE-CONTENT"
+  ],
+  "engines": {
+    "node": ">=20.19"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "private": true
+}

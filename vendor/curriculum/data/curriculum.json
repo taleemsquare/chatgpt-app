@@ -1,0 +1,5564 @@
+{
+  "name": "TaleemSquare K-12 curriculum map",
+  "version": "0.1.0",
+  "licence": "CC BY 4.0 (data), MIT (code). Attribution: TaleemSquare (https://taleemsquare.com)",
+  "status": "Original mapping. Not an official curriculum document. Non-US placements are age-equivalent estimates.",
+  "systems": {
+    "us": {
+      "id": "us",
+      "name": "United States (K–12)",
+      "countries": [
+        "United States",
+        "American-curriculum schools worldwide (including the UAE)"
+      ],
+      "notes": "Kindergarten then Grades 1–12. Many states use standards based on the Common Core State Standards; others use their own. School structure (elementary, middle, high) varies by district.",
+      "grades": [
+        {
+          "system": "us",
+          "code": "K",
+          "label": "Kindergarten",
+          "typicalAgeStart": 5,
+          "usGradeByAge": 0,
+          "stage": "Elementary school"
+        },
+        {
+          "system": "us",
+          "code": "G1",
+          "label": "Grade 1",
+          "typicalAgeStart": 6,
+          "usGradeByAge": 1,
+          "stage": "Elementary school"
+        },
+        {
+          "system": "us",
+          "code": "G2",
+          "label": "Grade 2",
+          "typicalAgeStart": 7,
+          "usGradeByAge": 2,
+          "stage": "Elementary school"
+        },
+        {
+          "system": "us",
+          "code": "G3",
+          "label": "Grade 3",
+          "typicalAgeStart": 8,
+          "usGradeByAge": 3,
+          "stage": "Elementary school"
+        },
+        {
+          "system": "us",
+          "code": "G4",
+          "label": "Grade 4",
+          "typicalAgeStart": 9,
+          "usGradeByAge": 4,
+          "stage": "Elementary school"
+        },
+        {
+          "system": "us",
+          "code": "G5",
+          "label": "Grade 5",
+          "typicalAgeStart": 10,
+          "usGradeByAge": 5,
+          "stage": "Elementary school"
+        },
+        {
+          "system": "us",
+          "code": "G6",
+          "label": "Grade 6",
+          "typicalAgeStart": 11,
+          "usGradeByAge": 6,
+          "stage": "Middle school"
+        },
+        {
+          "system": "us",
+          "code": "G7",
+          "label": "Grade 7",
+          "typicalAgeStart": 12,
+          "usGradeByAge": 7,
+          "stage": "Middle school"
+        },
+        {
+          "system": "us",
+          "code": "G8",
+          "label": "Grade 8",
+          "typicalAgeStart": 13,
+          "usGradeByAge": 8,
+          "stage": "Middle school"
+        },
+        {
+          "system": "us",
+          "code": "G9",
+          "label": "Grade 9",
+          "typicalAgeStart": 14,
+          "usGradeByAge": 9,
+          "stage": "High school"
+        },
+        {
+          "system": "us",
+          "code": "G10",
+          "label": "Grade 10",
+          "typicalAgeStart": 15,
+          "usGradeByAge": 10,
+          "stage": "High school"
+        },
+        {
+          "system": "us",
+          "code": "G11",
+          "label": "Grade 11",
+          "typicalAgeStart": 16,
+          "usGradeByAge": 11,
+          "stage": "High school"
+        },
+        {
+          "system": "us",
+          "code": "G12",
+          "label": "Grade 12",
+          "typicalAgeStart": 17,
+          "usGradeByAge": 12,
+          "stage": "High school"
+        }
+      ],
+      "sources": [
+        "ccss-math",
+        "ccss-ela"
+      ]
+    },
+    "england": {
+      "id": "england",
+      "name": "England (National Curriculum)",
+      "countries": [
+        "England",
+        "British-curriculum schools worldwide (including the UAE)"
+      ],
+      "notes": "Reception then Years 1–13. Key Stage 1 = Years 1–2, Key Stage 2 = Years 3–6, Key Stage 3 = Years 7–9, Key Stage 4 = Years 10–11 (GCSE), sixth form = Years 12–13 (A level). Children in Year N are about the same age as US Grade N−1. Scotland, Wales and Northern Ireland have their own systems.",
+      "grades": [
+        {
+          "system": "england",
+          "code": "R",
+          "label": "Reception",
+          "typicalAgeStart": 4,
+          "usGradeByAge": -1,
+          "stage": "Early Years Foundation Stage (Reception)"
+        },
+        {
+          "system": "england",
+          "code": "Y1",
+          "label": "Year 1",
+          "typicalAgeStart": 5,
+          "usGradeByAge": 0,
+          "stage": "Key Stage 1"
+        },
+        {
+          "system": "england",
+          "code": "Y2",
+          "label": "Year 2",
+          "typicalAgeStart": 6,
+          "usGradeByAge": 1,
+          "stage": "Key Stage 1"
+        },
+        {
+          "system": "england",
+          "code": "Y3",
+          "label": "Year 3",
+          "typicalAgeStart": 7,
+          "usGradeByAge": 2,
+          "stage": "Key Stage 2"
+        },
+        {
+          "system": "england",
+          "code": "Y4",
+          "label": "Year 4",
+          "typicalAgeStart": 8,
+          "usGradeByAge": 3,
+          "stage": "Key Stage 2"
+        },
+        {
+          "system": "england",
+          "code": "Y5",
+          "label": "Year 5",
+          "typicalAgeStart": 9,
+          "usGradeByAge": 4,
+          "stage": "Key Stage 2"
+        },
+        {
+          "system": "england",
+          "code": "Y6",
+          "label": "Year 6",
+          "typicalAgeStart": 10,
+          "usGradeByAge": 5,
+          "stage": "Key Stage 2"
+        },
+        {
+          "system": "england",
+          "code": "Y7",
+          "label": "Year 7",
+          "typicalAgeStart": 11,
+          "usGradeByAge": 6,
+          "stage": "Key Stage 3"
+        },
+        {
+          "system": "england",
+          "code": "Y8",
+          "label": "Year 8",
+          "typicalAgeStart": 12,
+          "usGradeByAge": 7,
+          "stage": "Key Stage 3"
+        },
+        {
+          "system": "england",
+          "code": "Y9",
+          "label": "Year 9",
+          "typicalAgeStart": 13,
+          "usGradeByAge": 8,
+          "stage": "Key Stage 3"
+        },
+        {
+          "system": "england",
+          "code": "Y10",
+          "label": "Year 10",
+          "typicalAgeStart": 14,
+          "usGradeByAge": 9,
+          "stage": "Key Stage 4 (GCSE)"
+        },
+        {
+          "system": "england",
+          "code": "Y11",
+          "label": "Year 11",
+          "typicalAgeStart": 15,
+          "usGradeByAge": 10,
+          "stage": "Key Stage 4 (GCSE)"
+        },
+        {
+          "system": "england",
+          "code": "Y12",
+          "label": "Year 12",
+          "typicalAgeStart": 16,
+          "usGradeByAge": 11,
+          "stage": "Sixth form / Key Stage 5 (A level)"
+        },
+        {
+          "system": "england",
+          "code": "Y13",
+          "label": "Year 13",
+          "typicalAgeStart": 17,
+          "usGradeByAge": 12,
+          "stage": "Sixth form / Key Stage 5 (A level)"
+        }
+      ],
+      "sources": [
+        "england-maths",
+        "england-english",
+        "gcse-maths"
+      ]
+    },
+    "canada": {
+      "id": "canada",
+      "name": "Canada (provincial curricula)",
+      "countries": [
+        "Canada"
+      ],
+      "notes": "Education is run by each province and territory, so curricula differ. Most use Kindergarten and Grades 1–12 (Ontario also has Junior Kindergarten). Quebec's structure differs (secondary 1–5, then CEGEP). Grade N is about the same age as US Grade N.",
+      "grades": [
+        {
+          "system": "canada",
+          "code": "K",
+          "label": "Kindergarten",
+          "typicalAgeStart": 5,
+          "usGradeByAge": 0,
+          "stage": "Elementary"
+        },
+        {
+          "system": "canada",
+          "code": "G1",
+          "label": "Grade 1",
+          "typicalAgeStart": 6,
+          "usGradeByAge": 1,
+          "stage": "Elementary"
+        },
+        {
+          "system": "canada",
+          "code": "G2",
+          "label": "Grade 2",
+          "typicalAgeStart": 7,
+          "usGradeByAge": 2,
+          "stage": "Elementary"
+        },
+        {
+          "system": "canada",
+          "code": "G3",
+          "label": "Grade 3",
+          "typicalAgeStart": 8,
+          "usGradeByAge": 3,
+          "stage": "Elementary"
+        },
+        {
+          "system": "canada",
+          "code": "G4",
+          "label": "Grade 4",
+          "typicalAgeStart": 9,
+          "usGradeByAge": 4,
+          "stage": "Elementary"
+        },
+        {
+          "system": "canada",
+          "code": "G5",
+          "label": "Grade 5",
+          "typicalAgeStart": 10,
+          "usGradeByAge": 5,
+          "stage": "Elementary"
+        },
+        {
+          "system": "canada",
+          "code": "G6",
+          "label": "Grade 6",
+          "typicalAgeStart": 11,
+          "usGradeByAge": 6,
+          "stage": "Elementary"
+        },
+        {
+          "system": "canada",
+          "code": "G7",
+          "label": "Grade 7",
+          "typicalAgeStart": 12,
+          "usGradeByAge": 7,
+          "stage": "Intermediate / middle"
+        },
+        {
+          "system": "canada",
+          "code": "G8",
+          "label": "Grade 8",
+          "typicalAgeStart": 13,
+          "usGradeByAge": 8,
+          "stage": "Intermediate / middle"
+        },
+        {
+          "system": "canada",
+          "code": "G9",
+          "label": "Grade 9",
+          "typicalAgeStart": 14,
+          "usGradeByAge": 9,
+          "stage": "Secondary"
+        },
+        {
+          "system": "canada",
+          "code": "G10",
+          "label": "Grade 10",
+          "typicalAgeStart": 15,
+          "usGradeByAge": 10,
+          "stage": "Secondary"
+        },
+        {
+          "system": "canada",
+          "code": "G11",
+          "label": "Grade 11",
+          "typicalAgeStart": 16,
+          "usGradeByAge": 11,
+          "stage": "Secondary"
+        },
+        {
+          "system": "canada",
+          "code": "G12",
+          "label": "Grade 12",
+          "typicalAgeStart": 17,
+          "usGradeByAge": 12,
+          "stage": "Secondary"
+        }
+      ],
+      "sources": [
+        "ontario-math",
+        "bc-math"
+      ]
+    },
+    "australia": {
+      "id": "australia",
+      "name": "Australia (Australian Curriculum)",
+      "countries": [
+        "Australia"
+      ],
+      "notes": "Foundation then Years 1–12. The Foundation year has different names by state: Kindergarten (NSW, ACT), Prep (QLD, VIC, TAS), Pre-primary (WA), Reception (SA) and Transition (NT). The Australian Curriculum covers Foundation to Year 10; senior secondary certificates are set by each state. NAPLAN tests literacy and numeracy in Years 3, 5, 7 and 9. Year N is about the same age as US Grade N, though the school year starts in late January or February.",
+      "grades": [
+        {
+          "system": "australia",
+          "code": "F",
+          "label": "Foundation",
+          "typicalAgeStart": 5,
+          "usGradeByAge": 0,
+          "stage": "Primary"
+        },
+        {
+          "system": "australia",
+          "code": "Y1",
+          "label": "Year 1",
+          "typicalAgeStart": 6,
+          "usGradeByAge": 1,
+          "stage": "Primary"
+        },
+        {
+          "system": "australia",
+          "code": "Y2",
+          "label": "Year 2",
+          "typicalAgeStart": 7,
+          "usGradeByAge": 2,
+          "stage": "Primary"
+        },
+        {
+          "system": "australia",
+          "code": "Y3",
+          "label": "Year 3",
+          "typicalAgeStart": 8,
+          "usGradeByAge": 3,
+          "stage": "Primary"
+        },
+        {
+          "system": "australia",
+          "code": "Y4",
+          "label": "Year 4",
+          "typicalAgeStart": 9,
+          "usGradeByAge": 4,
+          "stage": "Primary"
+        },
+        {
+          "system": "australia",
+          "code": "Y5",
+          "label": "Year 5",
+          "typicalAgeStart": 10,
+          "usGradeByAge": 5,
+          "stage": "Primary"
+        },
+        {
+          "system": "australia",
+          "code": "Y6",
+          "label": "Year 6",
+          "typicalAgeStart": 11,
+          "usGradeByAge": 6,
+          "stage": "Primary"
+        },
+        {
+          "system": "australia",
+          "code": "Y7",
+          "label": "Year 7",
+          "typicalAgeStart": 12,
+          "usGradeByAge": 7,
+          "stage": "Secondary (Years 7–10)"
+        },
+        {
+          "system": "australia",
+          "code": "Y8",
+          "label": "Year 8",
+          "typicalAgeStart": 13,
+          "usGradeByAge": 8,
+          "stage": "Secondary (Years 7–10)"
+        },
+        {
+          "system": "australia",
+          "code": "Y9",
+          "label": "Year 9",
+          "typicalAgeStart": 14,
+          "usGradeByAge": 9,
+          "stage": "Secondary (Years 7–10)"
+        },
+        {
+          "system": "australia",
+          "code": "Y10",
+          "label": "Year 10",
+          "typicalAgeStart": 15,
+          "usGradeByAge": 10,
+          "stage": "Secondary (Years 7–10)"
+        },
+        {
+          "system": "australia",
+          "code": "Y11",
+          "label": "Year 11",
+          "typicalAgeStart": 16,
+          "usGradeByAge": 11,
+          "stage": "Senior secondary (Years 11–12)"
+        },
+        {
+          "system": "australia",
+          "code": "Y12",
+          "label": "Year 12",
+          "typicalAgeStart": 17,
+          "usGradeByAge": 12,
+          "stage": "Senior secondary (Years 11–12)"
+        }
+      ],
+      "sources": [
+        "australian-curriculum",
+        "naplan"
+      ]
+    },
+    "ib": {
+      "id": "ib",
+      "name": "International Baccalaureate (PYP, MYP, DP)",
+      "countries": [
+        "IB World Schools worldwide (including the UAE)"
+      ],
+      "notes": "Primary Years Programme (ages 3–12), Middle Years Programme (ages 11–16, MYP years 1–5) and Diploma Programme (ages 16–19, two years). Schools map IB years onto local grades in their own way.",
+      "grades": [
+        {
+          "system": "ib",
+          "code": "PYP-K",
+          "label": "PYP (Kindergarten age)",
+          "typicalAgeStart": 5,
+          "usGradeByAge": 0,
+          "stage": "Primary Years Programme"
+        },
+        {
+          "system": "ib",
+          "code": "PYP-1",
+          "label": "PYP (Grade 1 age)",
+          "typicalAgeStart": 6,
+          "usGradeByAge": 1,
+          "stage": "Primary Years Programme"
+        },
+        {
+          "system": "ib",
+          "code": "PYP-2",
+          "label": "PYP (Grade 2 age)",
+          "typicalAgeStart": 7,
+          "usGradeByAge": 2,
+          "stage": "Primary Years Programme"
+        },
+        {
+          "system": "ib",
+          "code": "PYP-3",
+          "label": "PYP (Grade 3 age)",
+          "typicalAgeStart": 8,
+          "usGradeByAge": 3,
+          "stage": "Primary Years Programme"
+        },
+        {
+          "system": "ib",
+          "code": "PYP-4",
+          "label": "PYP (Grade 4 age)",
+          "typicalAgeStart": 9,
+          "usGradeByAge": 4,
+          "stage": "Primary Years Programme"
+        },
+        {
+          "system": "ib",
+          "code": "PYP-5",
+          "label": "PYP (Grade 5 age)",
+          "typicalAgeStart": 10,
+          "usGradeByAge": 5,
+          "stage": "Primary Years Programme"
+        },
+        {
+          "system": "ib",
+          "code": "MYP1",
+          "label": "MYP year 1",
+          "typicalAgeStart": 11,
+          "usGradeByAge": 6,
+          "stage": "Middle Years Programme"
+        },
+        {
+          "system": "ib",
+          "code": "MYP2",
+          "label": "MYP year 2",
+          "typicalAgeStart": 12,
+          "usGradeByAge": 7,
+          "stage": "Middle Years Programme"
+        },
+        {
+          "system": "ib",
+          "code": "MYP3",
+          "label": "MYP year 3",
+          "typicalAgeStart": 13,
+          "usGradeByAge": 8,
+          "stage": "Middle Years Programme"
+        },
+        {
+          "system": "ib",
+          "code": "MYP4",
+          "label": "MYP year 4",
+          "typicalAgeStart": 14,
+          "usGradeByAge": 9,
+          "stage": "Middle Years Programme"
+        },
+        {
+          "system": "ib",
+          "code": "MYP5",
+          "label": "MYP year 5",
+          "typicalAgeStart": 15,
+          "usGradeByAge": 10,
+          "stage": "Middle Years Programme"
+        },
+        {
+          "system": "ib",
+          "code": "DP1",
+          "label": "Diploma Programme year 1",
+          "typicalAgeStart": 16,
+          "usGradeByAge": 11,
+          "stage": "Diploma Programme"
+        },
+        {
+          "system": "ib",
+          "code": "DP2",
+          "label": "Diploma Programme year 2",
+          "typicalAgeStart": 17,
+          "usGradeByAge": 12,
+          "stage": "Diploma Programme"
+        }
+      ],
+      "sources": [
+        "ib-programmes"
+      ]
+    }
+  },
+  "uae": {
+    "country": "United Arab Emirates",
+    "notes": "UAE schools follow the Ministry of Education curriculum or a private curriculum, commonly American (US), British (England), IB or Indian. Use the system your child's school follows. Dubai's private schools and their curricula are listed by the KHDA.",
+    "commonSystems": [
+      "us",
+      "england",
+      "ib"
+    ],
+    "sources": [
+      "khda",
+      "uae-moe"
+    ]
+  },
+  "topics": [
+    {
+      "id": "count-on",
+      "subject": "math",
+      "title": "Counting on and back",
+      "strand": "counting-and-place-value",
+      "usGrades": [
+        0,
+        1
+      ],
+      "ccss": [
+        "K.CC"
+      ],
+      "prerequisites": [],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "count-on"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Kindergarten",
+          "to": "Grade 1",
+          "strand": "Number & Operations in Base Ten",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 1",
+          "to": "Year 2",
+          "strand": "Number – number and place value",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Kindergarten",
+          "to": "Grade 1",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Foundation",
+          "to": "Year 1",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Kindergarten age)",
+          "to": "PYP (Grade 1 age)",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "compare-numbers",
+      "subject": "math",
+      "title": "Comparing numbers",
+      "strand": "counting-and-place-value",
+      "usGrades": [
+        0,
+        2
+      ],
+      "ccss": [
+        "K.CC",
+        "1.NBT",
+        "2.NBT"
+      ],
+      "prerequisites": [
+        "count-on"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "compare-numbers"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Kindergarten",
+          "to": "Grade 2",
+          "strand": "Number & Operations in Base Ten",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 1",
+          "to": "Year 3",
+          "strand": "Number – number and place value",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Kindergarten",
+          "to": "Grade 2",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Foundation",
+          "to": "Year 2",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Kindergarten age)",
+          "to": "PYP (Grade 2 age)",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "add-within-10",
+      "subject": "math",
+      "title": "Adding within 10",
+      "strand": "addition-and-subtraction",
+      "usGrades": [
+        0,
+        1
+      ],
+      "ccss": [
+        "K.OA"
+      ],
+      "prerequisites": [
+        "count-on"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "add-within-10"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Kindergarten",
+          "to": "Grade 1",
+          "strand": "Operations & Algebraic Thinking",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 1",
+          "to": "Year 2",
+          "strand": "Number – addition and subtraction",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Kindergarten",
+          "to": "Grade 1",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Foundation",
+          "to": "Year 1",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Kindergarten age)",
+          "to": "PYP (Grade 1 age)",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "add-within-20",
+      "subject": "math",
+      "title": "Adding within 20",
+      "strand": "addition-and-subtraction",
+      "usGrades": [
+        1,
+        2
+      ],
+      "ccss": [
+        "1.OA",
+        "2.OA"
+      ],
+      "prerequisites": [
+        "add-within-10"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "add-within-20"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 1",
+          "to": "Grade 2",
+          "strand": "Operations & Algebraic Thinking",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 2",
+          "to": "Year 3",
+          "strand": "Number – addition and subtraction",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 1",
+          "to": "Grade 2",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 1",
+          "to": "Year 2",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 1 age)",
+          "to": "PYP (Grade 2 age)",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "subtract-within-20",
+      "subject": "math",
+      "title": "Subtracting within 20",
+      "strand": "addition-and-subtraction",
+      "usGrades": [
+        1,
+        2
+      ],
+      "ccss": [
+        "1.OA",
+        "2.OA"
+      ],
+      "prerequisites": [
+        "add-within-20"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "subtract-within-20"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 1",
+          "to": "Grade 2",
+          "strand": "Operations & Algebraic Thinking",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 2",
+          "to": "Year 3",
+          "strand": "Number – addition and subtraction",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 1",
+          "to": "Grade 2",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 1",
+          "to": "Year 2",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 1 age)",
+          "to": "PYP (Grade 2 age)",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "shapes-properties",
+      "subject": "math",
+      "title": "Properties of 2D shapes",
+      "strand": "geometry",
+      "usGrades": [
+        1,
+        3
+      ],
+      "ccss": [
+        "K.G",
+        "1.G",
+        "2.G"
+      ],
+      "prerequisites": [
+        "count-on"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "shapes-properties"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 1",
+          "to": "Grade 3",
+          "strand": "Geometry",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 2",
+          "to": "Year 4",
+          "strand": "Geometry and measures",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 1",
+          "to": "Grade 3",
+          "strand": "Spatial sense / Geometry",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 1",
+          "to": "Year 3",
+          "strand": "Space / Measurement",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 1 age)",
+          "to": "PYP (Grade 3 age)",
+          "strand": "Geometry and trigonometry",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "place-value",
+      "subject": "math",
+      "title": "Place value",
+      "strand": "counting-and-place-value",
+      "usGrades": [
+        1,
+        4
+      ],
+      "ccss": [
+        "1.NBT",
+        "2.NBT",
+        "4.NBT"
+      ],
+      "prerequisites": [
+        "compare-numbers"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "place-value"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 1",
+          "to": "Grade 4",
+          "strand": "Number & Operations in Base Ten",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 2",
+          "to": "Year 5",
+          "strand": "Number – number and place value",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 1",
+          "to": "Grade 4",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 1",
+          "to": "Year 4",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 1 age)",
+          "to": "PYP (Grade 4 age)",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "number-patterns",
+      "subject": "math",
+      "title": "Number patterns",
+      "strand": "functions-and-sequences",
+      "usGrades": [
+        1,
+        4
+      ],
+      "ccss": [
+        "3.OA",
+        "4.OA"
+      ],
+      "prerequisites": [
+        "add-within-20"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "number-patterns"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 1",
+          "to": "Grade 4",
+          "strand": "Functions",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 2",
+          "to": "Year 5",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 1",
+          "to": "Grade 4",
+          "strand": "Algebra (patterns and relations)",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 1",
+          "to": "Year 4",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 1 age)",
+          "to": "PYP (Grade 4 age)",
+          "strand": "Algebra / Functions",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "add-two-digit",
+      "subject": "math",
+      "title": "Adding two-digit numbers",
+      "strand": "addition-and-subtraction",
+      "usGrades": [
+        2,
+        3
+      ],
+      "ccss": [
+        "2.NBT"
+      ],
+      "prerequisites": [
+        "add-within-20",
+        "place-value"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "add-two-digit"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 2",
+          "to": "Grade 3",
+          "strand": "Operations & Algebraic Thinking",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 3",
+          "to": "Year 4",
+          "strand": "Number – addition and subtraction",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 2",
+          "to": "Grade 3",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 2",
+          "to": "Year 3",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 2 age)",
+          "to": "PYP (Grade 3 age)",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "subtract-two-digit",
+      "subject": "math",
+      "title": "Subtracting two-digit numbers",
+      "strand": "addition-and-subtraction",
+      "usGrades": [
+        2,
+        3
+      ],
+      "ccss": [
+        "2.NBT"
+      ],
+      "prerequisites": [
+        "subtract-within-20",
+        "place-value"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "subtract-two-digit"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 2",
+          "to": "Grade 3",
+          "strand": "Operations & Algebraic Thinking",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 3",
+          "to": "Year 4",
+          "strand": "Number – addition and subtraction",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 2",
+          "to": "Grade 3",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 2",
+          "to": "Year 3",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 2 age)",
+          "to": "PYP (Grade 3 age)",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "elapsed-time",
+      "subject": "math",
+      "title": "Telling time and elapsed time",
+      "strand": "measurement",
+      "usGrades": [
+        2,
+        4
+      ],
+      "ccss": [
+        "2.MD",
+        "3.MD"
+      ],
+      "prerequisites": [
+        "add-within-20"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "elapsed-time"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 2",
+          "to": "Grade 4",
+          "strand": "Measurement & Data",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 3",
+          "to": "Year 5",
+          "strand": "Measurement",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 2",
+          "to": "Grade 4",
+          "strand": "Measurement",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 2",
+          "to": "Year 4",
+          "strand": "Measurement",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 2 age)",
+          "to": "PYP (Grade 4 age)",
+          "strand": "Measurement",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "money",
+      "subject": "math",
+      "title": "Money and change",
+      "strand": "measurement",
+      "usGrades": [
+        2,
+        4
+      ],
+      "ccss": [
+        "2.MD"
+      ],
+      "prerequisites": [
+        "add-within-20",
+        "place-value"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "money"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 2",
+          "to": "Grade 4",
+          "strand": "Measurement & Data",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 3",
+          "to": "Year 5",
+          "strand": "Measurement",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 2",
+          "to": "Grade 4",
+          "strand": "Measurement",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 2",
+          "to": "Year 4",
+          "strand": "Measurement",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 2 age)",
+          "to": "PYP (Grade 4 age)",
+          "strand": "Measurement",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "add-subtract-three-digit",
+      "subject": "math",
+      "title": "Adding and subtracting within 1,000",
+      "strand": "addition-and-subtraction",
+      "usGrades": [
+        3,
+        4
+      ],
+      "ccss": [
+        "2.NBT",
+        "3.NBT"
+      ],
+      "prerequisites": [
+        "add-two-digit",
+        "subtract-two-digit"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "add-subtract-three-digit"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 3",
+          "to": "Grade 4",
+          "strand": "Operations & Algebraic Thinking",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 4",
+          "to": "Year 5",
+          "strand": "Number – addition and subtraction",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 3",
+          "to": "Grade 4",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 3",
+          "to": "Year 4",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 3 age)",
+          "to": "PYP (Grade 4 age)",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "rounding",
+      "subject": "math",
+      "title": "Rounding whole numbers",
+      "strand": "counting-and-place-value",
+      "usGrades": [
+        3,
+        4
+      ],
+      "ccss": [
+        "3.NBT",
+        "4.NBT"
+      ],
+      "prerequisites": [
+        "place-value"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "rounding"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 3",
+          "to": "Grade 4",
+          "strand": "Number & Operations in Base Ten",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 4",
+          "to": "Year 5",
+          "strand": "Number – number and place value",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 3",
+          "to": "Grade 4",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 3",
+          "to": "Year 4",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 3 age)",
+          "to": "PYP (Grade 4 age)",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "multiplication-facts",
+      "subject": "math",
+      "title": "Multiplication facts",
+      "strand": "multiplication-and-division",
+      "usGrades": [
+        3,
+        4
+      ],
+      "ccss": [
+        "3.OA"
+      ],
+      "prerequisites": [
+        "number-patterns",
+        "add-two-digit"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "multiplication-facts"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 3",
+          "to": "Grade 4",
+          "strand": "Operations & Algebraic Thinking",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 4",
+          "to": "Year 5",
+          "strand": "Number – multiplication and division",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 3",
+          "to": "Grade 4",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 3",
+          "to": "Year 4",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 3 age)",
+          "to": "PYP (Grade 4 age)",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "division-facts",
+      "subject": "math",
+      "title": "Division facts",
+      "strand": "multiplication-and-division",
+      "usGrades": [
+        3,
+        4
+      ],
+      "ccss": [
+        "3.OA"
+      ],
+      "prerequisites": [
+        "multiplication-facts"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "division-facts"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 3",
+          "to": "Grade 4",
+          "strand": "Operations & Algebraic Thinking",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 4",
+          "to": "Year 5",
+          "strand": "Number – multiplication and division",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 3",
+          "to": "Grade 4",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 3",
+          "to": "Year 4",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 3 age)",
+          "to": "PYP (Grade 4 age)",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "perimeter",
+      "subject": "math",
+      "title": "Perimeter",
+      "strand": "geometry",
+      "usGrades": [
+        3,
+        4
+      ],
+      "ccss": [
+        "3.MD"
+      ],
+      "prerequisites": [
+        "add-two-digit"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "perimeter"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 3",
+          "to": "Grade 4",
+          "strand": "Geometry",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 4",
+          "to": "Year 5",
+          "strand": "Geometry and measures",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 3",
+          "to": "Grade 4",
+          "strand": "Spatial sense / Geometry",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 3",
+          "to": "Year 4",
+          "strand": "Space / Measurement",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 3 age)",
+          "to": "PYP (Grade 4 age)",
+          "strand": "Geometry and trigonometry",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "area-rectangles",
+      "subject": "math",
+      "title": "Area of rectangles and composite shapes",
+      "strand": "geometry",
+      "usGrades": [
+        3,
+        5
+      ],
+      "ccss": [
+        "3.MD",
+        "4.MD"
+      ],
+      "prerequisites": [
+        "multiplication-facts"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "area-rectangles"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 3",
+          "to": "Grade 5",
+          "strand": "Geometry",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 4",
+          "to": "Year 6",
+          "strand": "Geometry and measures",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 3",
+          "to": "Grade 5",
+          "strand": "Spatial sense / Geometry",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 3",
+          "to": "Year 5",
+          "strand": "Space / Measurement",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 3 age)",
+          "to": "PYP (Grade 5 age)",
+          "strand": "Geometry and trigonometry",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "equivalent-fractions",
+      "subject": "math",
+      "title": "Equivalent fractions",
+      "strand": "fractions",
+      "usGrades": [
+        3,
+        4
+      ],
+      "ccss": [
+        "3.NF",
+        "4.NF"
+      ],
+      "prerequisites": [
+        "multiplication-facts"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "equivalent-fractions"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 3",
+          "to": "Grade 4",
+          "strand": "Number & Operations—Fractions",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 4",
+          "to": "Year 5",
+          "strand": "Number – fractions",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 3",
+          "to": "Grade 4",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 3",
+          "to": "Year 4",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 3 age)",
+          "to": "PYP (Grade 4 age)",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "compare-fractions",
+      "subject": "math",
+      "title": "Comparing fractions",
+      "strand": "fractions",
+      "usGrades": [
+        3,
+        5
+      ],
+      "ccss": [
+        "3.NF",
+        "4.NF"
+      ],
+      "prerequisites": [
+        "equivalent-fractions"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "compare-fractions"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 3",
+          "to": "Grade 5",
+          "strand": "Number & Operations—Fractions",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 4",
+          "to": "Year 6",
+          "strand": "Number – fractions",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 3",
+          "to": "Grade 5",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 3",
+          "to": "Year 5",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 3 age)",
+          "to": "PYP (Grade 5 age)",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "fraction-of-amount",
+      "subject": "math",
+      "title": "Fractions of an amount",
+      "strand": "fractions",
+      "usGrades": [
+        3,
+        5
+      ],
+      "ccss": [
+        "4.NF",
+        "5.NF"
+      ],
+      "prerequisites": [
+        "division-facts"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "fraction-of-amount"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 3",
+          "to": "Grade 5",
+          "strand": "Number & Operations—Fractions",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 4",
+          "to": "Year 6",
+          "strand": "Number – fractions",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 3",
+          "to": "Grade 5",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 3",
+          "to": "Year 5",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 3 age)",
+          "to": "PYP (Grade 5 age)",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "add-subtract-like-fractions",
+      "subject": "math",
+      "title": "Adding and subtracting like fractions",
+      "strand": "fractions",
+      "usGrades": [
+        4,
+        4
+      ],
+      "ccss": [
+        "4.NF"
+      ],
+      "prerequisites": [
+        "equivalent-fractions"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "add-subtract-like-fractions"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 4",
+          "to": "Grade 4",
+          "strand": "Number & Operations—Fractions",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 5",
+          "to": "Year 5",
+          "strand": "Number – fractions",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 4",
+          "to": "Grade 4",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 4",
+          "to": "Year 4",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 4 age)",
+          "to": "PYP (Grade 4 age)",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "multiply-multi-digit",
+      "subject": "math",
+      "title": "Multi-digit multiplication",
+      "strand": "multiplication-and-division",
+      "usGrades": [
+        4,
+        5
+      ],
+      "ccss": [
+        "4.NBT",
+        "5.NBT"
+      ],
+      "prerequisites": [
+        "multiplication-facts",
+        "place-value"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "multiply-multi-digit"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 4",
+          "to": "Grade 5",
+          "strand": "Operations & Algebraic Thinking",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 5",
+          "to": "Year 6",
+          "strand": "Number – multiplication and division",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 4",
+          "to": "Grade 5",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 4",
+          "to": "Year 5",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 4 age)",
+          "to": "PYP (Grade 5 age)",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "mixed-improper",
+      "subject": "math",
+      "title": "Mixed numbers and improper fractions",
+      "strand": "fractions",
+      "usGrades": [
+        4,
+        5
+      ],
+      "ccss": [
+        "4.NF"
+      ],
+      "prerequisites": [
+        "division-facts",
+        "equivalent-fractions"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "mixed-improper"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 4",
+          "to": "Grade 5",
+          "strand": "Number & Operations—Fractions",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 5",
+          "to": "Year 6",
+          "strand": "Number – fractions",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 4",
+          "to": "Grade 5",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 4",
+          "to": "Year 5",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 4 age)",
+          "to": "PYP (Grade 5 age)",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "decimal-place-value",
+      "subject": "math",
+      "title": "Decimal place value",
+      "strand": "decimals-and-percentages",
+      "usGrades": [
+        4,
+        5
+      ],
+      "ccss": [
+        "4.NF",
+        "5.NBT"
+      ],
+      "prerequisites": [
+        "place-value",
+        "equivalent-fractions"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "decimal-place-value"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 4",
+          "to": "Grade 5",
+          "strand": "Number System / Ratios & Proportional Relationships",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 5",
+          "to": "Year 6",
+          "strand": "Number – fractions (including decimals and percentages)",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 4",
+          "to": "Grade 5",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 4",
+          "to": "Year 5",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 4 age)",
+          "to": "PYP (Grade 5 age)",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "long-division",
+      "subject": "math",
+      "title": "Long division",
+      "strand": "multiplication-and-division",
+      "usGrades": [
+        4,
+        6
+      ],
+      "ccss": [
+        "4.NBT",
+        "5.NBT",
+        "6.NS"
+      ],
+      "prerequisites": [
+        "division-facts",
+        "multiply-multi-digit"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "long-division"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 4",
+          "to": "Grade 6",
+          "strand": "Operations & Algebraic Thinking",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 5",
+          "to": "Year 7",
+          "strand": "Number – multiplication and division",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 4",
+          "to": "Grade 6",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 4",
+          "to": "Year 6",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 4 age)",
+          "to": "MYP year 1",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "factors-multiples",
+      "subject": "math",
+      "title": "Factors and multiples",
+      "strand": "number-theory",
+      "usGrades": [
+        4,
+        6
+      ],
+      "ccss": [
+        "4.OA",
+        "6.NS"
+      ],
+      "prerequisites": [
+        "multiplication-facts",
+        "division-facts"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "factors-multiples"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 4",
+          "to": "Grade 6",
+          "strand": "The Number System / Expressions & Equations",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 5",
+          "to": "Year 7",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 4",
+          "to": "Grade 6",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 4",
+          "to": "Year 6",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 4 age)",
+          "to": "MYP year 1",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "prime-numbers",
+      "subject": "math",
+      "title": "Prime and composite numbers",
+      "strand": "number-theory",
+      "usGrades": [
+        4,
+        6
+      ],
+      "ccss": [
+        "4.OA"
+      ],
+      "prerequisites": [
+        "factors-multiples"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "prime-numbers"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 4",
+          "to": "Grade 6",
+          "strand": "The Number System / Expressions & Equations",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 5",
+          "to": "Year 7",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 4",
+          "to": "Grade 6",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 4",
+          "to": "Year 6",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 4 age)",
+          "to": "MYP year 1",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "simplify-fractions",
+      "subject": "math",
+      "title": "Simplifying fractions",
+      "strand": "fractions",
+      "usGrades": [
+        4,
+        6
+      ],
+      "ccss": [
+        "4.NF",
+        "5.NF"
+      ],
+      "prerequisites": [
+        "factors-multiples",
+        "equivalent-fractions"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "simplify-fractions"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 4",
+          "to": "Grade 6",
+          "strand": "Number & Operations—Fractions",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 5",
+          "to": "Year 7",
+          "strand": "Number – fractions",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 4",
+          "to": "Grade 6",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 4",
+          "to": "Year 6",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 4 age)",
+          "to": "MYP year 1",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "unit-conversion",
+      "subject": "math",
+      "title": "Converting units of measure",
+      "strand": "measurement",
+      "usGrades": [
+        4,
+        6
+      ],
+      "ccss": [
+        "4.MD",
+        "5.MD"
+      ],
+      "prerequisites": [
+        "multiply-multi-digit",
+        "decimal-place-value"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "unit-conversion"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 4",
+          "to": "Grade 6",
+          "strand": "Measurement & Data",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 5",
+          "to": "Year 7",
+          "strand": "Measurement",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 4",
+          "to": "Grade 6",
+          "strand": "Measurement",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 4",
+          "to": "Year 6",
+          "strand": "Measurement",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 4 age)",
+          "to": "MYP year 1",
+          "strand": "Measurement",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "angles",
+      "subject": "math",
+      "title": "Angles",
+      "strand": "geometry",
+      "usGrades": [
+        4,
+        8
+      ],
+      "ccss": [
+        "4.MD",
+        "7.G",
+        "8.G"
+      ],
+      "prerequisites": [
+        "add-subtract-three-digit"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "angles"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 4",
+          "to": "Grade 8",
+          "strand": "Geometry",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 5",
+          "to": "Year 9",
+          "strand": "Geometry and measures",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 4",
+          "to": "Grade 8",
+          "strand": "Spatial sense / Geometry",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 4",
+          "to": "Year 8",
+          "strand": "Space / Measurement",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 4 age)",
+          "to": "MYP year 3",
+          "strand": "Geometry and trigonometry",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "add-unlike-fractions",
+      "subject": "math",
+      "title": "Adding fractions with unlike denominators",
+      "strand": "fractions",
+      "usGrades": [
+        5,
+        6
+      ],
+      "ccss": [
+        "5.NF"
+      ],
+      "prerequisites": [
+        "add-subtract-like-fractions",
+        "factors-multiples",
+        "mixed-improper"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "add-unlike-fractions"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 5",
+          "to": "Grade 6",
+          "strand": "Number & Operations—Fractions",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 6",
+          "to": "Year 7",
+          "strand": "Number – fractions",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 5",
+          "to": "Grade 6",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 5",
+          "to": "Year 6",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 5 age)",
+          "to": "MYP year 1",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "subtract-unlike-fractions",
+      "subject": "math",
+      "title": "Subtracting fractions with unlike denominators",
+      "strand": "fractions",
+      "usGrades": [
+        5,
+        6
+      ],
+      "ccss": [
+        "5.NF"
+      ],
+      "prerequisites": [
+        "add-unlike-fractions"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "subtract-unlike-fractions"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 5",
+          "to": "Grade 6",
+          "strand": "Number & Operations—Fractions",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 6",
+          "to": "Year 7",
+          "strand": "Number – fractions",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 5",
+          "to": "Grade 6",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 5",
+          "to": "Year 6",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 5 age)",
+          "to": "MYP year 1",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "multiply-fractions",
+      "subject": "math",
+      "title": "Multiplying fractions",
+      "strand": "fractions",
+      "usGrades": [
+        5,
+        6
+      ],
+      "ccss": [
+        "5.NF"
+      ],
+      "prerequisites": [
+        "simplify-fractions",
+        "fraction-of-amount"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "multiply-fractions"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 5",
+          "to": "Grade 6",
+          "strand": "Number & Operations—Fractions",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 6",
+          "to": "Year 7",
+          "strand": "Number – fractions",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 5",
+          "to": "Grade 6",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 5",
+          "to": "Year 6",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 5 age)",
+          "to": "MYP year 1",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "divide-fractions",
+      "subject": "math",
+      "title": "Dividing fractions",
+      "strand": "fractions",
+      "usGrades": [
+        5,
+        7
+      ],
+      "ccss": [
+        "5.NF",
+        "6.NS"
+      ],
+      "prerequisites": [
+        "multiply-fractions"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "divide-fractions"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 5",
+          "to": "Grade 7",
+          "strand": "Number & Operations—Fractions",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 6",
+          "to": "Year 8",
+          "strand": "Number – fractions",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 5",
+          "to": "Grade 7",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 5",
+          "to": "Year 7",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 5 age)",
+          "to": "MYP year 2",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "decimal-add-subtract",
+      "subject": "math",
+      "title": "Adding and subtracting decimals",
+      "strand": "decimals-and-percentages",
+      "usGrades": [
+        5,
+        6
+      ],
+      "ccss": [
+        "5.NBT",
+        "6.NS"
+      ],
+      "prerequisites": [
+        "decimal-place-value"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "decimal-add-subtract"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 5",
+          "to": "Grade 6",
+          "strand": "Number System / Ratios & Proportional Relationships",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 6",
+          "to": "Year 7",
+          "strand": "Number – fractions (including decimals and percentages)",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 5",
+          "to": "Grade 6",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 5",
+          "to": "Year 6",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 5 age)",
+          "to": "MYP year 1",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "decimal-multiply-divide",
+      "subject": "math",
+      "title": "Multiplying and dividing decimals",
+      "strand": "decimals-and-percentages",
+      "usGrades": [
+        5,
+        6
+      ],
+      "ccss": [
+        "5.NBT",
+        "6.NS"
+      ],
+      "prerequisites": [
+        "decimal-add-subtract",
+        "multiply-multi-digit"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "decimal-multiply-divide"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 5",
+          "to": "Grade 6",
+          "strand": "Number System / Ratios & Proportional Relationships",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 6",
+          "to": "Year 7",
+          "strand": "Number – fractions (including decimals and percentages)",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 5",
+          "to": "Grade 6",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 5",
+          "to": "Year 6",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 5 age)",
+          "to": "MYP year 1",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "order-of-operations",
+      "subject": "math",
+      "title": "Order of operations",
+      "strand": "algebra",
+      "usGrades": [
+        5,
+        7
+      ],
+      "ccss": [
+        "5.OA",
+        "6.EE"
+      ],
+      "prerequisites": [
+        "multiply-multi-digit"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "order-of-operations"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 5",
+          "to": "Grade 7",
+          "strand": "Expressions & Equations / Algebra",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 6",
+          "to": "Year 8",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 5",
+          "to": "Grade 7",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 5",
+          "to": "Year 7",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 5 age)",
+          "to": "MYP year 2",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "volume",
+      "subject": "math",
+      "title": "Volume of prisms and cylinders",
+      "strand": "geometry",
+      "usGrades": [
+        5,
+        8
+      ],
+      "ccss": [
+        "5.MD",
+        "8.G"
+      ],
+      "prerequisites": [
+        "area-rectangles",
+        "multiply-multi-digit"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "volume"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 5",
+          "to": "Grade 8",
+          "strand": "Geometry",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 6",
+          "to": "Year 9",
+          "strand": "Geometry and measures",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 5",
+          "to": "Grade 8",
+          "strand": "Spatial sense / Geometry",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 5",
+          "to": "Year 8",
+          "strand": "Space / Measurement",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 5 age)",
+          "to": "MYP year 3",
+          "strand": "Geometry and trigonometry",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "integers",
+      "subject": "math",
+      "title": "Operations with negative numbers",
+      "strand": "number-theory",
+      "usGrades": [
+        6,
+        7
+      ],
+      "ccss": [
+        "6.NS",
+        "7.NS"
+      ],
+      "prerequisites": [
+        "add-subtract-three-digit"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "integers"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 6",
+          "to": "Grade 7",
+          "strand": "The Number System / Expressions & Equations",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 7",
+          "to": "Year 8",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 6",
+          "to": "Grade 7",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 6",
+          "to": "Year 7",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 1",
+          "to": "MYP year 2",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "fraction-decimal-percent",
+      "subject": "math",
+      "title": "Fractions, decimals and percentages",
+      "strand": "decimals-and-percentages",
+      "usGrades": [
+        6,
+        7
+      ],
+      "ccss": [
+        "6.RP",
+        "7.NS"
+      ],
+      "prerequisites": [
+        "decimal-place-value",
+        "simplify-fractions"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "fraction-decimal-percent"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 6",
+          "to": "Grade 7",
+          "strand": "Number System / Ratios & Proportional Relationships",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 7",
+          "to": "Year 8",
+          "strand": "Number – fractions (including decimals and percentages)",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 6",
+          "to": "Grade 7",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 6",
+          "to": "Year 7",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 1",
+          "to": "MYP year 2",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "percent-of-number",
+      "subject": "math",
+      "title": "Percentage of a number",
+      "strand": "decimals-and-percentages",
+      "usGrades": [
+        6,
+        7
+      ],
+      "ccss": [
+        "6.RP"
+      ],
+      "prerequisites": [
+        "fraction-decimal-percent"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "percent-of-number"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 6",
+          "to": "Grade 7",
+          "strand": "Number System / Ratios & Proportional Relationships",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 7",
+          "to": "Year 8",
+          "strand": "Number – fractions (including decimals and percentages)",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 6",
+          "to": "Grade 7",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 6",
+          "to": "Year 7",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 1",
+          "to": "MYP year 2",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "ratios",
+      "subject": "math",
+      "title": "Simplifying ratios",
+      "strand": "ratio-and-proportion",
+      "usGrades": [
+        6,
+        7
+      ],
+      "ccss": [
+        "6.RP"
+      ],
+      "prerequisites": [
+        "simplify-fractions"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "ratios"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 6",
+          "to": "Grade 7",
+          "strand": "Ratios & Proportional Relationships",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 7",
+          "to": "Year 8",
+          "strand": "Ratio and proportion",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 6",
+          "to": "Grade 7",
+          "strand": "Number / Financial literacy",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 6",
+          "to": "Year 7",
+          "strand": "Number / Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 1",
+          "to": "MYP year 2",
+          "strand": "Number / Algebra",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "unit-rate",
+      "subject": "math",
+      "title": "Unit rates",
+      "strand": "ratio-and-proportion",
+      "usGrades": [
+        6,
+        7
+      ],
+      "ccss": [
+        "6.RP"
+      ],
+      "prerequisites": [
+        "long-division",
+        "ratios"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "unit-rate"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 6",
+          "to": "Grade 7",
+          "strand": "Ratios & Proportional Relationships",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 7",
+          "to": "Year 8",
+          "strand": "Ratio and proportion",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 6",
+          "to": "Grade 7",
+          "strand": "Number / Financial literacy",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 6",
+          "to": "Year 7",
+          "strand": "Number / Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 1",
+          "to": "MYP year 2",
+          "strand": "Number / Algebra",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "area-triangles-parallelograms",
+      "subject": "math",
+      "title": "Area of triangles, parallelograms and trapezoids",
+      "strand": "geometry",
+      "usGrades": [
+        6,
+        7
+      ],
+      "ccss": [
+        "6.G"
+      ],
+      "prerequisites": [
+        "area-rectangles",
+        "multiply-fractions"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "area-triangles-parallelograms"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 6",
+          "to": "Grade 7",
+          "strand": "Geometry",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 7",
+          "to": "Year 8",
+          "strand": "Geometry and measures",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 6",
+          "to": "Grade 7",
+          "strand": "Spatial sense / Geometry",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 6",
+          "to": "Year 7",
+          "strand": "Space / Measurement",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 1",
+          "to": "MYP year 2",
+          "strand": "Geometry and trigonometry",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "mean-median-mode-range",
+      "subject": "math",
+      "title": "Mean, median, mode and range",
+      "strand": "statistics-and-probability",
+      "usGrades": [
+        6,
+        7
+      ],
+      "ccss": [
+        "6.SP"
+      ],
+      "prerequisites": [
+        "long-division"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "mean-median-mode-range"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 6",
+          "to": "Grade 7",
+          "strand": "Statistics & Probability",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 7",
+          "to": "Year 8",
+          "strand": "Statistics / Probability",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 6",
+          "to": "Grade 7",
+          "strand": "Data",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 6",
+          "to": "Year 7",
+          "strand": "Statistics / Probability",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 1",
+          "to": "MYP year 2",
+          "strand": "Statistics and probability",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "evaluate-expressions",
+      "subject": "math",
+      "title": "Evaluating expressions",
+      "strand": "algebra",
+      "usGrades": [
+        6,
+        7
+      ],
+      "ccss": [
+        "6.EE"
+      ],
+      "prerequisites": [
+        "order-of-operations",
+        "integers"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "evaluate-expressions"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 6",
+          "to": "Grade 7",
+          "strand": "Expressions & Equations / Algebra",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 7",
+          "to": "Year 8",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 6",
+          "to": "Grade 7",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 6",
+          "to": "Year 7",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 1",
+          "to": "MYP year 2",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "one-step-equations",
+      "subject": "math",
+      "title": "One-step equations",
+      "strand": "algebra",
+      "usGrades": [
+        6,
+        7
+      ],
+      "ccss": [
+        "6.EE"
+      ],
+      "prerequisites": [
+        "evaluate-expressions"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "one-step-equations"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 6",
+          "to": "Grade 7",
+          "strand": "Expressions & Equations / Algebra",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 7",
+          "to": "Year 8",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 6",
+          "to": "Grade 7",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 6",
+          "to": "Year 7",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 1",
+          "to": "MYP year 2",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "exponents",
+      "subject": "math",
+      "title": "Exponents and powers",
+      "strand": "number-theory",
+      "usGrades": [
+        6,
+        8
+      ],
+      "ccss": [
+        "6.EE",
+        "8.EE"
+      ],
+      "prerequisites": [
+        "multiplication-facts",
+        "order-of-operations"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "exponents"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 6",
+          "to": "Grade 8",
+          "strand": "The Number System / Expressions & Equations",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 7",
+          "to": "Year 9",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 6",
+          "to": "Grade 8",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 6",
+          "to": "Year 8",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 1",
+          "to": "MYP year 3",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "square-roots",
+      "subject": "math",
+      "title": "Square and cube roots",
+      "strand": "number-theory",
+      "usGrades": [
+        7,
+        8
+      ],
+      "ccss": [
+        "8.EE"
+      ],
+      "prerequisites": [
+        "exponents"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "square-roots"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 7",
+          "to": "Grade 8",
+          "strand": "The Number System / Expressions & Equations",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 8",
+          "to": "Year 9",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 7",
+          "to": "Grade 8",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 7",
+          "to": "Year 8",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 2",
+          "to": "MYP year 3",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "percent-change",
+      "subject": "math",
+      "title": "Percentage increase and decrease",
+      "strand": "decimals-and-percentages",
+      "usGrades": [
+        7,
+        8
+      ],
+      "ccss": [
+        "7.RP"
+      ],
+      "prerequisites": [
+        "percent-of-number"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "percent-change"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 7",
+          "to": "Grade 8",
+          "strand": "Number System / Ratios & Proportional Relationships",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 8",
+          "to": "Year 9",
+          "strand": "Number – fractions (including decimals and percentages)",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 7",
+          "to": "Grade 8",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 7",
+          "to": "Year 8",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 2",
+          "to": "MYP year 3",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "proportions",
+      "subject": "math",
+      "title": "Solving proportions",
+      "strand": "ratio-and-proportion",
+      "usGrades": [
+        7,
+        8
+      ],
+      "ccss": [
+        "7.RP"
+      ],
+      "prerequisites": [
+        "ratios",
+        "one-step-equations"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "proportions"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 7",
+          "to": "Grade 8",
+          "strand": "Ratios & Proportional Relationships",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 8",
+          "to": "Year 9",
+          "strand": "Ratio and proportion",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 7",
+          "to": "Grade 8",
+          "strand": "Number / Financial literacy",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 7",
+          "to": "Year 8",
+          "strand": "Number / Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 2",
+          "to": "MYP year 3",
+          "strand": "Number / Algebra",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "simple-interest",
+      "subject": "math",
+      "title": "Simple interest",
+      "strand": "ratio-and-proportion",
+      "usGrades": [
+        7,
+        8
+      ],
+      "ccss": [
+        "7.RP"
+      ],
+      "prerequisites": [
+        "percent-of-number"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "simple-interest"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 7",
+          "to": "Grade 8",
+          "strand": "Ratios & Proportional Relationships",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 8",
+          "to": "Year 9",
+          "strand": "Ratio and proportion",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 7",
+          "to": "Grade 8",
+          "strand": "Number / Financial literacy",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 7",
+          "to": "Year 8",
+          "strand": "Number / Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 2",
+          "to": "MYP year 3",
+          "strand": "Number / Algebra",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "circles",
+      "subject": "math",
+      "title": "Circumference and area of circles",
+      "strand": "geometry",
+      "usGrades": [
+        7,
+        8
+      ],
+      "ccss": [
+        "7.G"
+      ],
+      "prerequisites": [
+        "decimal-multiply-divide",
+        "area-rectangles"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "circles"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 7",
+          "to": "Grade 8",
+          "strand": "Geometry",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 8",
+          "to": "Year 9",
+          "strand": "Geometry and measures",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 7",
+          "to": "Grade 8",
+          "strand": "Spatial sense / Geometry",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 7",
+          "to": "Year 8",
+          "strand": "Space / Measurement",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 2",
+          "to": "MYP year 3",
+          "strand": "Geometry and trigonometry",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "probability",
+      "subject": "math",
+      "title": "Probability",
+      "strand": "statistics-and-probability",
+      "usGrades": [
+        7,
+        8
+      ],
+      "ccss": [
+        "7.SP"
+      ],
+      "prerequisites": [
+        "simplify-fractions",
+        "multiply-fractions"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "probability"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 7",
+          "to": "Grade 8",
+          "strand": "Statistics & Probability",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 8",
+          "to": "Year 9",
+          "strand": "Statistics / Probability",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 7",
+          "to": "Grade 8",
+          "strand": "Data",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 7",
+          "to": "Year 8",
+          "strand": "Statistics / Probability",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 2",
+          "to": "MYP year 3",
+          "strand": "Statistics and probability",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "two-step-equations",
+      "subject": "math",
+      "title": "Two-step equations",
+      "strand": "algebra",
+      "usGrades": [
+        7,
+        8
+      ],
+      "ccss": [
+        "7.EE"
+      ],
+      "prerequisites": [
+        "one-step-equations",
+        "integers"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "two-step-equations"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 7",
+          "to": "Grade 8",
+          "strand": "Expressions & Equations / Algebra",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 8",
+          "to": "Year 9",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 7",
+          "to": "Grade 8",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 7",
+          "to": "Year 8",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 2",
+          "to": "MYP year 3",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "inequalities",
+      "subject": "math",
+      "title": "Solving inequalities",
+      "strand": "algebra",
+      "usGrades": [
+        7,
+        9
+      ],
+      "ccss": [
+        "7.EE",
+        "A-REI"
+      ],
+      "prerequisites": [
+        "two-step-equations"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "inequalities"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 7",
+          "to": "Grade 9",
+          "strand": "Expressions & Equations / Algebra",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 8",
+          "to": "Year 10",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 7",
+          "to": "Grade 9",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 7",
+          "to": "Year 9",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 2",
+          "to": "MYP year 4",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "scientific-notation",
+      "subject": "math",
+      "title": "Scientific notation",
+      "strand": "number-theory",
+      "usGrades": [
+        8,
+        9
+      ],
+      "ccss": [
+        "8.EE"
+      ],
+      "prerequisites": [
+        "exponents",
+        "decimal-multiply-divide"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "scientific-notation"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 8",
+          "to": "Grade 9",
+          "strand": "The Number System / Expressions & Equations",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 9",
+          "to": "Year 10",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 8",
+          "to": "Grade 9",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 8",
+          "to": "Year 9",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 3",
+          "to": "MYP year 4",
+          "strand": "Number",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "pythagorean-theorem",
+      "subject": "math",
+      "title": "Pythagorean theorem",
+      "strand": "geometry",
+      "usGrades": [
+        8,
+        9
+      ],
+      "ccss": [
+        "8.G"
+      ],
+      "prerequisites": [
+        "square-roots",
+        "exponents"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "pythagorean-theorem"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 8",
+          "to": "Grade 9",
+          "strand": "Geometry",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 9",
+          "to": "Year 10",
+          "strand": "Geometry and measures",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 8",
+          "to": "Grade 9",
+          "strand": "Spatial sense / Geometry",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 8",
+          "to": "Year 9",
+          "strand": "Space / Measurement",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 3",
+          "to": "MYP year 4",
+          "strand": "Geometry and trigonometry",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "multi-step-equations",
+      "subject": "math",
+      "title": "Multi-step equations",
+      "strand": "algebra",
+      "usGrades": [
+        8,
+        9
+      ],
+      "ccss": [
+        "8.EE",
+        "A-REI"
+      ],
+      "prerequisites": [
+        "two-step-equations"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "multi-step-equations"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 8",
+          "to": "Grade 9",
+          "strand": "Expressions & Equations / Algebra",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 9",
+          "to": "Year 10",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 8",
+          "to": "Grade 9",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 8",
+          "to": "Year 9",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 3",
+          "to": "MYP year 4",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "linear-functions",
+      "subject": "math",
+      "title": "Linear functions",
+      "strand": "functions-and-sequences",
+      "usGrades": [
+        8,
+        9
+      ],
+      "ccss": [
+        "8.F",
+        "F-IF"
+      ],
+      "prerequisites": [
+        "two-step-equations",
+        "evaluate-expressions"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "linear-functions"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 8",
+          "to": "Grade 9",
+          "strand": "Functions",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 9",
+          "to": "Year 10",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 8",
+          "to": "Grade 9",
+          "strand": "Algebra (patterns and relations)",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 8",
+          "to": "Year 9",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 3",
+          "to": "MYP year 4",
+          "strand": "Algebra / Functions",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "slope",
+      "subject": "math",
+      "title": "Slope of a line",
+      "strand": "functions-and-sequences",
+      "usGrades": [
+        8,
+        9
+      ],
+      "ccss": [
+        "8.EE",
+        "8.F"
+      ],
+      "prerequisites": [
+        "integers",
+        "simplify-fractions"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "slope"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 8",
+          "to": "Grade 9",
+          "strand": "Functions",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 9",
+          "to": "Year 10",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 8",
+          "to": "Grade 9",
+          "strand": "Algebra (patterns and relations)",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 8",
+          "to": "Year 9",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 3",
+          "to": "MYP year 4",
+          "strand": "Algebra / Functions",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "distance-midpoint",
+      "subject": "math",
+      "title": "Distance and midpoint",
+      "strand": "geometry",
+      "usGrades": [
+        8,
+        10
+      ],
+      "ccss": [
+        "8.G",
+        "G-GPE"
+      ],
+      "prerequisites": [
+        "pythagorean-theorem",
+        "integers"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "distance-midpoint"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 8",
+          "to": "Grade 10",
+          "strand": "Geometry",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 9",
+          "to": "Year 11",
+          "strand": "Geometry and measures",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 8",
+          "to": "Grade 10",
+          "strand": "Spatial sense / Geometry",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 8",
+          "to": "Year 10",
+          "strand": "Space / Measurement",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 3",
+          "to": "MYP year 5",
+          "strand": "Geometry and trigonometry",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "systems-of-equations",
+      "subject": "math",
+      "title": "Systems of linear equations",
+      "strand": "algebra",
+      "usGrades": [
+        8,
+        10
+      ],
+      "ccss": [
+        "8.EE",
+        "A-REI"
+      ],
+      "prerequisites": [
+        "multi-step-equations",
+        "linear-functions"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "systems-of-equations"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 8",
+          "to": "Grade 10",
+          "strand": "Expressions & Equations / Algebra",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 9",
+          "to": "Year 11",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 8",
+          "to": "Grade 10",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 8",
+          "to": "Year 10",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 3",
+          "to": "MYP year 5",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "sequences",
+      "subject": "math",
+      "title": "Arithmetic and geometric sequences",
+      "strand": "functions-and-sequences",
+      "usGrades": [
+        8,
+        11
+      ],
+      "ccss": [
+        "F-BF",
+        "F-LE"
+      ],
+      "prerequisites": [
+        "number-patterns",
+        "linear-functions"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "sequences"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 8",
+          "to": "Grade 11",
+          "strand": "Functions",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 9",
+          "to": "Year 12",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 8",
+          "to": "Grade 11",
+          "strand": "Algebra (patterns and relations)",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 8",
+          "to": "Year 11",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 3",
+          "to": "Diploma Programme year 1",
+          "strand": "Algebra / Functions",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "expand-binomials",
+      "subject": "math",
+      "title": "Expanding brackets",
+      "strand": "algebra",
+      "usGrades": [
+        9,
+        10
+      ],
+      "ccss": [
+        "A-SSE",
+        "A-APR"
+      ],
+      "prerequisites": [
+        "multi-step-equations",
+        "exponents"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "expand-binomials"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 9",
+          "to": "Grade 10",
+          "strand": "Expressions & Equations / Algebra",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 10",
+          "to": "Year 11",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 9",
+          "to": "Grade 10",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 9",
+          "to": "Year 10",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 4",
+          "to": "MYP year 5",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "factor-quadratics",
+      "subject": "math",
+      "title": "Factoring quadratics",
+      "strand": "algebra",
+      "usGrades": [
+        9,
+        10
+      ],
+      "ccss": [
+        "A-SSE"
+      ],
+      "prerequisites": [
+        "expand-binomials"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "factor-quadratics"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 9",
+          "to": "Grade 10",
+          "strand": "Expressions & Equations / Algebra",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 10",
+          "to": "Year 11",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 9",
+          "to": "Grade 10",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 9",
+          "to": "Year 10",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 4",
+          "to": "MYP year 5",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "quadratic-equations",
+      "subject": "math",
+      "title": "Solving quadratic equations",
+      "strand": "algebra",
+      "usGrades": [
+        9,
+        11
+      ],
+      "ccss": [
+        "A-REI",
+        "A-SSE"
+      ],
+      "prerequisites": [
+        "factor-quadratics"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "quadratic-equations"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 9",
+          "to": "Grade 11",
+          "strand": "Expressions & Equations / Algebra",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 10",
+          "to": "Year 12",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 9",
+          "to": "Grade 11",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 9",
+          "to": "Year 11",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 4",
+          "to": "Diploma Programme year 1",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "right-triangle-trig",
+      "subject": "math",
+      "title": "Right-triangle trigonometry",
+      "strand": "trigonometry",
+      "usGrades": [
+        9,
+        11
+      ],
+      "ccss": [
+        "G-SRT"
+      ],
+      "prerequisites": [
+        "pythagorean-theorem",
+        "proportions"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "right-triangle-trig"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 9",
+          "to": "Grade 11",
+          "strand": "Geometry (Similarity, Right Triangles & Trigonometry)",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 10",
+          "to": "Year 12",
+          "strand": "Geometry and measures",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 9",
+          "to": "Grade 11",
+          "strand": "Trigonometry",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 9",
+          "to": "Year 11",
+          "strand": "Measurement (Year 9–10 trigonometry)",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 4",
+          "to": "Diploma Programme year 1",
+          "strand": "Geometry and trigonometry",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "exponential-growth",
+      "subject": "math",
+      "title": "Exponential growth and decay",
+      "strand": "functions-and-sequences",
+      "usGrades": [
+        9,
+        12
+      ],
+      "ccss": [
+        "F-LE",
+        "A-SSE"
+      ],
+      "prerequisites": [
+        "percent-change",
+        "exponents"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "exponential-growth"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 9",
+          "to": "Grade 12",
+          "strand": "Functions",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 10",
+          "to": "Year 13",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 9",
+          "to": "Grade 12",
+          "strand": "Algebra (patterns and relations)",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 9",
+          "to": "Year 12",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 4",
+          "to": "Diploma Programme year 2",
+          "strand": "Algebra / Functions",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "logarithms",
+      "subject": "math",
+      "title": "Logarithms",
+      "strand": "functions-and-sequences",
+      "usGrades": [
+        10,
+        12
+      ],
+      "ccss": [
+        "F-LE",
+        "F-BF"
+      ],
+      "prerequisites": [
+        "exponents",
+        "exponential-growth"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "logarithms"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 10",
+          "to": "Grade 12",
+          "strand": "Functions",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 11",
+          "to": "Year 13",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 10",
+          "to": "Grade 12",
+          "strand": "Algebra (patterns and relations)",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 10",
+          "to": "Year 12",
+          "strand": "Algebra",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 5",
+          "to": "Diploma Programme year 2",
+          "strand": "Algebra / Functions",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "counting-principles",
+      "subject": "math",
+      "title": "Permutations and combinations",
+      "strand": "statistics-and-probability",
+      "usGrades": [
+        10,
+        12
+      ],
+      "ccss": [
+        "S-CP"
+      ],
+      "prerequisites": [
+        "probability",
+        "multiplication-facts"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "counting-principles"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 10",
+          "to": "Grade 12",
+          "strand": "Statistics & Probability",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 11",
+          "to": "Year 13",
+          "strand": "Statistics / Probability",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 10",
+          "to": "Grade 12",
+          "strand": "Data",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 10",
+          "to": "Year 12",
+          "strand": "Statistics / Probability",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "MYP year 5",
+          "to": "Diploma Programme year 2",
+          "strand": "Statistics and probability",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "derivatives-power-rule",
+      "subject": "math",
+      "title": "Derivatives with the power rule",
+      "strand": "calculus",
+      "usGrades": [
+        11,
+        12
+      ],
+      "ccss": [],
+      "prerequisites": [
+        "exponents",
+        "linear-functions",
+        "slope"
+      ],
+      "practice": {
+        "package": "@taleemsquare/math-engine",
+        "id": "derivatives-power-rule"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 11",
+          "to": "Grade 12",
+          "strand": "Calculus (beyond the Common Core)",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 12",
+          "to": "Year 13",
+          "strand": "A level mathematics (differentiation)",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 11",
+          "to": "Grade 12",
+          "strand": "Calculus",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 11",
+          "to": "Year 12",
+          "strand": "Senior secondary mathematics",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "Diploma Programme year 1",
+          "to": "Diploma Programme year 2",
+          "strand": "Calculus (DP)",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "short-vowels",
+      "subject": "english",
+      "title": "Short vowel sounds",
+      "strand": "phonics",
+      "usGrades": [
+        0,
+        1
+      ],
+      "ccss": [
+        "RF.K",
+        "RF.1"
+      ],
+      "prerequisites": [],
+      "practice": {
+        "package": "@taleemsquare/english-tools",
+        "id": "short-vowels"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Kindergarten",
+          "to": "Grade 1",
+          "strand": "Reading: Foundational Skills",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 1",
+          "to": "Year 2",
+          "strand": "Reading – word reading",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Kindergarten",
+          "to": "Grade 1",
+          "strand": "Reading (foundations)",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Foundation",
+          "to": "Year 1",
+          "strand": "Literacy (phonic and word knowledge)",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Kindergarten age)",
+          "to": "PYP (Grade 1 age)",
+          "strand": "Language",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "digraphs-and-blends",
+      "subject": "english",
+      "title": "Digraphs and blends",
+      "strand": "phonics",
+      "usGrades": [
+        1,
+        2
+      ],
+      "ccss": [
+        "RF.1",
+        "RF.2"
+      ],
+      "prerequisites": [
+        "short-vowels"
+      ],
+      "practice": {
+        "package": "@taleemsquare/english-tools",
+        "id": "digraphs-and-blends"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 1",
+          "to": "Grade 2",
+          "strand": "Reading: Foundational Skills",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 2",
+          "to": "Year 3",
+          "strand": "Reading – word reading",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 1",
+          "to": "Grade 2",
+          "strand": "Reading (foundations)",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 1",
+          "to": "Year 2",
+          "strand": "Literacy (phonic and word knowledge)",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 1 age)",
+          "to": "PYP (Grade 2 age)",
+          "strand": "Language",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "magic-e",
+      "subject": "english",
+      "title": "Silent e (magic e)",
+      "strand": "phonics",
+      "usGrades": [
+        1,
+        2
+      ],
+      "ccss": [
+        "RF.1",
+        "RF.2"
+      ],
+      "prerequisites": [
+        "short-vowels"
+      ],
+      "practice": {
+        "package": "@taleemsquare/english-tools",
+        "id": "magic-e"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 1",
+          "to": "Grade 2",
+          "strand": "Reading: Foundational Skills",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 2",
+          "to": "Year 3",
+          "strand": "Reading – word reading",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 1",
+          "to": "Grade 2",
+          "strand": "Reading (foundations)",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 1",
+          "to": "Year 2",
+          "strand": "Literacy (phonic and word knowledge)",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 1 age)",
+          "to": "PYP (Grade 2 age)",
+          "strand": "Language",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "antonyms",
+      "subject": "english",
+      "title": "Antonyms",
+      "strand": "vocabulary",
+      "usGrades": [
+        0,
+        10
+      ],
+      "ccss": [
+        "L.K",
+        "L.4"
+      ],
+      "prerequisites": [],
+      "practice": {
+        "package": "@taleemsquare/english-tools",
+        "id": "antonyms"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Kindergarten",
+          "to": "Grade 10",
+          "strand": "Language: Vocabulary",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 1",
+          "to": "Year 11",
+          "strand": "Vocabulary, grammar and punctuation",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Kindergarten",
+          "to": "Grade 10",
+          "strand": "Language",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Foundation",
+          "to": "Year 10",
+          "strand": "Language",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Kindergarten age)",
+          "to": "MYP year 5",
+          "strand": "Language",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "synonyms",
+      "subject": "english",
+      "title": "Synonyms",
+      "strand": "vocabulary",
+      "usGrades": [
+        1,
+        10
+      ],
+      "ccss": [
+        "L.1",
+        "L.5"
+      ],
+      "prerequisites": [
+        "antonyms"
+      ],
+      "practice": {
+        "package": "@taleemsquare/english-tools",
+        "id": "synonyms"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 1",
+          "to": "Grade 10",
+          "strand": "Language: Vocabulary",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 2",
+          "to": "Year 11",
+          "strand": "Vocabulary, grammar and punctuation",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 1",
+          "to": "Grade 10",
+          "strand": "Language",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 1",
+          "to": "Year 10",
+          "strand": "Language",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 1 age)",
+          "to": "MYP year 5",
+          "strand": "Language",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "parts-of-speech",
+      "subject": "english",
+      "title": "Parts of speech",
+      "strand": "grammar",
+      "usGrades": [
+        1,
+        8
+      ],
+      "ccss": [
+        "L.1",
+        "L.3",
+        "L.5"
+      ],
+      "prerequisites": [],
+      "practice": {
+        "package": "@taleemsquare/english-tools",
+        "id": "parts-of-speech"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 1",
+          "to": "Grade 8",
+          "strand": "Language: Conventions",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 2",
+          "to": "Year 9",
+          "strand": "Vocabulary, grammar and punctuation",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 1",
+          "to": "Grade 8",
+          "strand": "Language (conventions)",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 1",
+          "to": "Year 8",
+          "strand": "Language",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 1 age)",
+          "to": "MYP year 3",
+          "strand": "Language",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "grammar-usage",
+      "subject": "english",
+      "title": "Grammar and punctuation",
+      "strand": "grammar",
+      "usGrades": [
+        1,
+        10
+      ],
+      "ccss": [
+        "L.1",
+        "L.2",
+        "L.4",
+        "L.7"
+      ],
+      "prerequisites": [
+        "parts-of-speech"
+      ],
+      "practice": {
+        "package": "@taleemsquare/english-tools",
+        "id": "grammar-usage"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 1",
+          "to": "Grade 10",
+          "strand": "Language: Conventions",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 2",
+          "to": "Year 11",
+          "strand": "Vocabulary, grammar and punctuation",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 1",
+          "to": "Grade 10",
+          "strand": "Language (conventions)",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 1",
+          "to": "Year 10",
+          "strand": "Language",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 1 age)",
+          "to": "MYP year 5",
+          "strand": "Language",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "spelling",
+      "subject": "english",
+      "title": "Spelling",
+      "strand": "spelling",
+      "usGrades": [
+        1,
+        9
+      ],
+      "ccss": [
+        "L.2",
+        "RF.2",
+        "RF.3"
+      ],
+      "prerequisites": [
+        "digraphs-and-blends",
+        "magic-e"
+      ],
+      "practice": {
+        "package": "@taleemsquare/english-tools",
+        "id": "spelling"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 1",
+          "to": "Grade 9",
+          "strand": "Language: Conventions (spelling)",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 2",
+          "to": "Year 10",
+          "strand": "Writing – transcription (spelling)",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 1",
+          "to": "Grade 9",
+          "strand": "Writing (spelling)",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 1",
+          "to": "Year 9",
+          "strand": "Literacy (spelling)",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 1 age)",
+          "to": "MYP year 4",
+          "strand": "Language",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    },
+    {
+      "id": "us-uk-spelling",
+      "subject": "english",
+      "title": "American and British spelling",
+      "strand": "spelling",
+      "usGrades": [
+        3,
+        8
+      ],
+      "ccss": [
+        "L.2"
+      ],
+      "prerequisites": [
+        "spelling"
+      ],
+      "practice": {
+        "package": "@taleemsquare/english-tools",
+        "id": "us-uk-spelling"
+      },
+      "review": "original-mapping",
+      "placements": {
+        "us": {
+          "system": "us",
+          "from": "Grade 3",
+          "to": "Grade 8",
+          "strand": "Language: Conventions (spelling)",
+          "method": "typical-us-placement"
+        },
+        "england": {
+          "system": "england",
+          "from": "Year 4",
+          "to": "Year 9",
+          "strand": "Writing – transcription (spelling)",
+          "method": "age-equivalent-estimate"
+        },
+        "canada": {
+          "system": "canada",
+          "from": "Grade 3",
+          "to": "Grade 8",
+          "strand": "Writing (spelling)",
+          "method": "age-equivalent-estimate"
+        },
+        "australia": {
+          "system": "australia",
+          "from": "Year 3",
+          "to": "Year 8",
+          "strand": "Literacy (spelling)",
+          "method": "age-equivalent-estimate"
+        },
+        "ib": {
+          "system": "ib",
+          "from": "PYP (Grade 3 age)",
+          "to": "MYP year 3",
+          "strand": "Language",
+          "method": "age-equivalent-estimate"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "ccss-math",
+      "title": "Common Core State Standards for Mathematics",
+      "publisher": "National Governors Association Center for Best Practices and Council of Chief State School Officers",
+      "url": "https://www.thecorestandards.org/Math/",
+      "licenceNote": "Used under the publisher's public licence; only domain codes are referenced here.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "ccss-ela",
+      "title": "Common Core State Standards for English Language Arts & Literacy",
+      "publisher": "National Governors Association Center for Best Practices and Council of Chief State School Officers",
+      "url": "https://www.thecorestandards.org/ELA-Literacy/",
+      "licenceNote": "Used under the publisher's public licence; only strand codes are referenced here.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "england-maths",
+      "title": "National curriculum in England: mathematics programmes of study",
+      "publisher": "Department for Education (GOV.UK)",
+      "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study",
+      "licenceNote": "Open Government Licence v3.0 (as stated on GOV.UK).",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "england-english",
+      "title": "National curriculum in England: English programmes of study",
+      "publisher": "Department for Education (GOV.UK)",
+      "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study",
+      "licenceNote": "Open Government Licence v3.0 (as stated on GOV.UK).",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "gcse-maths",
+      "title": "GCSE mathematics: subject content and assessment objectives",
+      "publisher": "Department for Education (GOV.UK)",
+      "url": "https://www.gov.uk/government/publications/gcse-mathematics-subject-content-and-assessment-objectives",
+      "licenceNote": "Open Government Licence v3.0 (as stated on GOV.UK).",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "australian-curriculum",
+      "title": "Australian Curriculum, Version 9.0",
+      "publisher": "Australian Curriculum, Assessment and Reporting Authority (ACARA)",
+      "url": "https://www.australiancurriculum.edu.au/",
+      "licenceNote": "See ACARA's terms of use; only strand names and year levels are referenced here.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "naplan",
+      "title": "NAPLAN",
+      "publisher": "ACARA (National Assessment Program)",
+      "url": "https://www.nap.edu.au/naplan",
+      "licenceNote": "Referenced for test years (3, 5, 7, 9) and domains only.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "ontario-math",
+      "title": "Ontario curriculum: elementary mathematics",
+      "publisher": "Ontario Ministry of Education",
+      "url": "https://www.dcp.edu.gov.on.ca/en/curriculum/elementary-mathematics",
+      "licenceNote": "Linked only.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "bc-math",
+      "title": "B.C. Curriculum: Mathematics (K–12)",
+      "publisher": "British Columbia Ministry of Education and Child Care",
+      "url": "https://curriculum.gov.bc.ca/curriculum/mathematics",
+      "licenceNote": "Linked only.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "ib-programmes",
+      "title": "IB education programmes (PYP, MYP, DP)",
+      "publisher": "International Baccalaureate Organization",
+      "url": "https://www.ibo.org/programmes/",
+      "licenceNote": "Linked only; programme ages as published by the IB.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "khda",
+      "title": "Knowledge and Human Development Authority (Dubai private schools)",
+      "publisher": "Government of Dubai",
+      "url": "https://web.khda.gov.ae/en",
+      "licenceNote": "Linked only.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "uae-moe",
+      "title": "UAE Ministry of Education",
+      "publisher": "Government of the United Arab Emirates",
+      "url": "https://www.moe.gov.ae/",
+      "licenceNote": "Linked only.",
+      "checked": "2026-12-11"
+    }
+  ]
+}

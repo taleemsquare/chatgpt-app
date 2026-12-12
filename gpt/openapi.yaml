@@ -1,0 +1,181 @@
+openapi: 3.1.0
+info:
+  title: TaleemSquare Math & Reading Help
+  description: Free K-12 math and reading practice, skills checks, step-by-step solutions and printable worksheets. No accounts, no personal data, nothing stored.
+  version: 1.0.0
+servers:
+  - url: https://apps.taleemsquare.com
+paths:
+  /api/skills-check:
+    post:
+      operationId: findSkillsCheck
+      summary: Create a short skills check
+      description: Creates a 6 to 10 question skills check for a grade, subject and country. Returns a checkId, any reading passage, and the questions (no answers).
+      x-openai-isConsequential: false
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required: [grade, subject, country]
+              properties:
+                grade: { type: integer, minimum: 0, maximum: 12, description: "US grade number. 0 = Kindergarten. UK Year N = N-1. Australia Foundation = 0, Year N = N." }
+                subject: { type: string, enum: [math, english] }
+                country: { type: string, enum: [US, UK, CA, AU, AE] }
+                topic: { type: string, maxLength: 60, description: "Optional focus such as fractions or phonics." }
+      responses:
+        "200": { description: The skills check, content: { application/json: { schema: { $ref: "#/components/schemas/Any" } } } }
+        "400": { $ref: "#/components/responses/Error" }
+  /api/skills-check/answers:
+    post:
+      operationId: checkSkillsAnswers
+      summary: Score a skills check and get the parent report
+      description: Scores the answers, finds gaps and returns a parent report with practice to do first. Booking and tutoring links are included only when they fit.
+      x-openai-isConsequential: false
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required: [check_id, answers]
+              properties:
+                check_id: { type: string, maxLength: 60 }
+                answers: { type: array, maxItems: 12, items: { type: string, maxLength: 200 }, description: "Answers in question order. Empty string for a skipped question." }
+      responses:
+        "200": { description: The parent report, content: { application/json: { schema: { $ref: "#/components/schemas/Any" } } } }
+        "400": { $ref: "#/components/responses/Error" }
+  /api/practice:
+    post:
+      operationId: practiceQuestions
+      summary: Get practice questions on a topic
+      description: Returns 1 to 20 practice questions (no answers) on a math or English topic at easy, medium, hard or mixed level.
+      x-openai-isConsequential: false
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required: [topic]
+              properties:
+                topic: { type: string, minLength: 1, maxLength: 60, description: "Topic id or plain words, such as fractions, area, phonics, synonyms." }
+                level: { type: string, enum: [easy, medium, hard, mixed] }
+                count: { type: integer, minimum: 1, maximum: 20 }
+                country: { type: string, enum: [US, UK, CA, AU, AE] }
+                grade: { type: integer, minimum: 0, maximum: 12 }
+      responses:
+        "200": { description: The questions, content: { application/json: { schema: { $ref: "#/components/schemas/Any" } } } }
+        "400": { $ref: "#/components/responses/Error" }
+  /api/practice/check:
+    post:
+      operationId: checkAnswer
+      summary: Check one practice answer
+      description: Checks one answer to a practice question and returns feedback, the correct answer if wrong, and worked steps.
+      x-openai-isConsequential: false
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required: [question_id, answer]
+              properties:
+                question_id: { type: string, maxLength: 80 }
+                answer: { type: string, maxLength: 200 }
+      responses:
+        "200": { description: The result, content: { application/json: { schema: { $ref: "#/components/schemas/Any" } } } }
+        "400": { $ref: "#/components/responses/Error" }
+  /api/solve:
+    post:
+      operationId: solveStepByStep
+      summary: Solve a math problem step by step
+      description: Runs one of 31 calculators (fractions, percentages, ratios, equations, geometry, statistics, units, probability, trigonometry) and returns the result with steps. See listCalculators for inputs.
+      x-openai-isConsequential: false
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required: [calculator, inputs]
+              properties:
+                calculator: { type: string, description: "Calculator name from listCalculators, such as fraction_calculator or percent_of." }
+                inputs: { type: object, additionalProperties: true, description: "Named inputs, for example {a: '3/4', op: '+', b: '1/6'}." }
+      responses:
+        "200": { description: The solution, content: { application/json: { schema: { $ref: "#/components/schemas/Any" } } } }
+        "400": { $ref: "#/components/responses/Error" }
+  /api/calculators:
+    get:
+      operationId: listCalculators
+      summary: List the calculators and their inputs
+      description: Lists the 31 calculator names with a description and example inputs for each.
+      x-openai-isConsequential: false
+      responses:
+        "200": { description: The list, content: { application/json: { schema: { $ref: "#/components/schemas/Any" } } } }
+  /api/worksheet:
+    post:
+      operationId: makeWorksheet
+      summary: Make a printable worksheet
+      description: Builds a worksheet on one to six topics in one subject and returns PDF and printable page links, plus the questions. Answer key optional.
+      x-openai-isConsequential: false
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required: [topics]
+              properties:
+                topics: { type: array, minItems: 1, maxItems: 6, items: { type: string, maxLength: 60 } }
+                count: { type: integer, minimum: 1, maximum: 40 }
+                level: { type: string, enum: [easy, medium, hard, mixed] }
+                paper: { type: string, enum: [letter, a4] }
+                include_answers: { type: boolean }
+                country: { type: string, enum: [US, UK, CA, AU, AE] }
+                grade: { type: integer, minimum: 0, maximum: 12 }
+      responses:
+        "200": { description: The worksheet links, content: { application/json: { schema: { $ref: "#/components/schemas/Any" } } } }
+        "400": { $ref: "#/components/responses/Error" }
+  /api/tutoring-options:
+    post:
+      operationId: tutoringOptions
+      summary: Tutoring options for a concern
+      description: Use only when a parent asks about tutoring. Returns things to try at home, what TaleemSquare tutoring includes, a matching page link and the free-assessment booking link.
+      x-openai-isConsequential: false
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required: [concern, grade, country]
+              properties:
+                concern: { type: string, minLength: 1, maxLength: 200, description: "The parent's concern in their words. No child names." }
+                grade: { type: integer, minimum: 0, maximum: 12 }
+                country: { type: string, enum: [US, UK, CA, AU, AE] }
+      responses:
+        "200": { description: The options, content: { application/json: { schema: { $ref: "#/components/schemas/Any" } } } }
+        "400": { $ref: "#/components/responses/Error" }
+components:
+  schemas:
+    Any:
+      type: object
+      additionalProperties: true
+  responses:
+    Error:
+      description: The input was not valid. The error field says what to change.
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              error: { type: string }

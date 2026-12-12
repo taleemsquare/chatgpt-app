@@ -1,0 +1,55 @@
+{
+  "name": "@taleemsquare/worksheet-generator",
+  "version": "0.1.0",
+  "description": "Printable K-12 math worksheets with answer keys and worked solutions, as HTML or PDF. Deterministic worksheet IDs, runs offline in the browser or Node.js.",
+  "keywords": [
+    "math-worksheets",
+    "worksheet-generator",
+    "printable",
+    "pdf",
+    "answer-key",
+    "education",
+    "k12",
+    "homeschooling",
+    "teachers",
+    "typescript"
+  ],
+  "license": "MIT",
+  "author": "TaleemSquare (https://taleemsquare.com)",
+  "homepage": "https://github.com/taleemsquare/k12-learning-tools/tree/main/packages/worksheet-generator#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/taleemsquare/k12-learning-tools.git",
+    "directory": "packages/worksheet-generator"
+  },
+  "bugs": {
+    "url": "https://github.com/taleemsquare/k12-learning-tools/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./pdf": {
+      "types": "./dist/render-pdf.d.ts",
+      "import": "./dist/render-pdf.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.19"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "private": true
+}

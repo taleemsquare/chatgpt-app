@@ -1,0 +1,54 @@
+{
+  "name": "@taleemsquare/curriculum",
+  "version": "0.1.0",
+  "description": "Open K-12 Math and English topic map with prerequisites, Common Core codes, US/England/Canada/Australia/IB grade equivalence, official source links and a homeschool learning-plan generator (CSV and calendar export).",
+  "keywords": [
+    "curriculum",
+    "k12",
+    "common-core",
+    "national-curriculum",
+    "australian-curriculum",
+    "ib",
+    "homeschooling",
+    "learning-plan",
+    "education",
+    "dataset"
+  ],
+  "license": "MIT AND CC-BY-4.0",
+  "author": "TaleemSquare (https://taleemsquare.com)",
+  "homepage": "https://github.com/taleemsquare/k12-learning-tools/tree/main/packages/curriculum#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/taleemsquare/k12-learning-tools.git",
+    "directory": "packages/curriculum"
+  },
+  "bugs": {
+    "url": "https://github.com/taleemsquare/k12-learning-tools/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./curriculum.json": "./data/curriculum.json",
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "data",
+    "README.md",
+    "LICENSE",
+    "LICENSE-CONTENT"
+  ],
+  "engines": {
+    "node": ">=20.19"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "private": true
+}

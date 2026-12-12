@@ -1,0 +1,53 @@
+{
+  "name": "@taleemsquare/math-engine",
+  "version": "0.1.0",
+  "description": "Exact fractions, step-by-step math calculators and a deterministic K-12 question generator with answer checking. Zero dependencies, runs offline.",
+  "keywords": [
+    "math",
+    "mathematics",
+    "education",
+    "edtech",
+    "k12",
+    "fractions",
+    "calculator",
+    "question-generator",
+    "worksheets",
+    "homeschooling",
+    "typescript"
+  ],
+  "license": "MIT",
+  "author": "TaleemSquare (https://taleemsquare.com)",
+  "homepage": "https://github.com/taleemsquare/k12-learning-tools/tree/main/packages/math-engine#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/taleemsquare/k12-learning-tools.git",
+    "directory": "packages/math-engine"
+  },
+  "bugs": {
+    "url": "https://github.com/taleemsquare/k12-learning-tools/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "LICENSE-CONTENT"
+  ],
+  "engines": {
+    "node": ">=20.19"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "private": true
+}

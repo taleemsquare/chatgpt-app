@@ -1,0 +1,38 @@
+{
+  "name": "taleemsquare-chatgpt-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "TaleemSquare Math & Reading Help: ChatGPT app (MCP server + widget) and Custom GPT actions backend.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node dist/server.mjs",
+    "dev": "npm run build && node dist/server.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/gen-widget.mjs && vitest run",
+    "load": "node scripts/load-check.mjs",
+    "package": "node scripts/package.mjs"
+  },
+  "dependencies": {
+    "@taleemsquare/assessment": "file:vendor/assessment",
+    "@taleemsquare/curriculum": "file:vendor/curriculum",
+    "@taleemsquare/english-tools": "file:vendor/english-tools",
+    "@taleemsquare/math-engine": "file:vendor/math-engine",
+    "@taleemsquare/report-generator": "file:vendor/report-generator",
+    "@taleemsquare/worksheet-generator": "file:vendor/worksheet-generator"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "^1.20.0",
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.25.0",
+    "happy-dom": "^21.0.4",
+    "pdf-lib": "1.17.1",
+    "typescript": "^5.6.0",
+    "vitest": "^3.0.0",
+    "yaml": "^2.9.1",
+    "zod": "^3.25.0"
+  }
+}

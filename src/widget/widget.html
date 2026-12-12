@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TaleemSquare Math and Reading Help</title>
+<style>
+:root{--bg:#fff;--fg:#1b2430;--muted:#5b6675;--line:#d9dee5;--brand:#0f766e;--brand-fg:#fff;--soft:#f1f5f9;--ok:#166534;--okbg:#e8f6ee;--bad:#9a3412;--badbg:#fdf0e7;--warn:#854d0e;--warnbg:#fef7e0}
+@media (prefers-color-scheme:dark){:root{--bg:#161b22;--fg:#e6edf3;--muted:#9aa7b5;--line:#2f3a47;--brand:#2dd4bf;--brand-fg:#06201c;--soft:#1f2630;--ok:#86efac;--okbg:#12301f;--bad:#fdba74;--badbg:#33210f;--warn:#fde68a;--warnbg:#33290c}}
+*{box-sizing:border-box}
+body{margin:0;padding:14px;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1{font-size:18px;margin:0 0 4px}h2{font-size:16px;margin:16px 0 6px}p{margin:6px 0}
+.muted{color:var(--muted);font-size:13px}
+.card{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0;background:var(--bg)}
+.passage{background:var(--soft);border-radius:10px;padding:10px 12px;margin:12px 0 6px;white-space:pre-wrap}
+.q{margin:14px 0}.q .p{font-weight:600}
+label.opt{display:flex;gap:8px;align-items:flex-start;padding:6px 8px;border:1px solid var(--line);border-radius:8px;margin:5px 0;cursor:pointer}
+input[type=text]{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);font:inherit;margin-top:6px}
+button{font:inherit;cursor:pointer;border-radius:10px;padding:8px 14px;border:1px solid var(--line);background:var(--soft);color:var(--fg)}
+button.primary{background:var(--brand);color:var(--brand-fg);border-color:var(--brand);font-weight:600}
+button:disabled{opacity:.55;cursor:default}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.pill{display:inline-block;padding:1px 9px;border-radius:99px;font-size:12px;font-weight:600}
+.secure{background:var(--okbg);color:var(--ok)}.developing{background:var(--warnbg);color:var(--warn)}.needs-practice{background:var(--badbg);color:var(--bad)}.not-enough-evidence{background:var(--soft);color:var(--muted)}
+.fb{padding:8px 10px;border-radius:8px;margin-top:8px}.fb.ok{background:var(--okbg);color:var(--ok)}.fb.no{background:var(--badbg);color:var(--bad)}
+.bar{height:8px;background:var(--soft);border-radius:99px;overflow:hidden;margin:4px 0}.bar i{display:block;height:100%;background:var(--brand)}
+.parent{border:2px solid var(--brand);border-radius:12px;padding:12px 14px;margin-top:16px}
+.parent h2{margin-top:0}
+ul{margin:6px 0;padding-left:20px}
+.steps li{margin:3px 0}.mathline{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;color:var(--muted)}
+@media print{.noprint{display:none!important}body{padding:0}}
+</style>
+</head>
+<body>
+<div id="root"><p class="muted">Loading...</p></div>
+<script>
+(function(){
+"use strict";
+var root=document.getElementById("root");
+var pending={},nextId=1,hostReady=false;
+function post(m){try{window.parent.postMessage(m,"*")}catch(e){}}
+function request(method,params){return new Promise(function(res,rej){var id=nextId++;pending[id]={res:res,rej:rej};post({jsonrpc:"2.0",id:id,method:method,params:params||{}});setTimeout(function(){if(pending[id]){delete pending[id];rej(new Error("timeout"))}},20000)})}
+function notify(method,params){post({jsonrpc:"2.0",method:method,params:params||{}})}
+window.addEventListener("message",function(ev){
+  var m=ev.data;if(!m||m.jsonrpc!=="2.0")return;
+  if(ev.source!==window.parent)return;
+  if(m.id!==undefined&&!m.method&&pending[m.id]){var p=pending[m.id];delete pending[m.id];if(m.error)p.rej(new Error(m.error.message||"error"));else p.res(m.result);return}
+  if(m.method==="ui/notifications/tool-result"&&m.params){var sc=m.params.structuredContent;if(sc)render(sc)}
+});
+window.addEventListener("openai:set_globals",function(){var o=window.openai&&window.openai.toolOutput;if(o)render(o)});
+function callTool(name,args){
+  if(window.openai&&typeof window.openai.callTool==="function"){return window.openai.callTool(name,args).then(function(r){return r&&(r.structuredContent||(r.result&&r.result.structuredContent)||r)})}
+  return request("tools/call",{name:name,arguments:args}).then(function(r){if(r&&r.isError){throw new Error(textOf(r)||"The tool reported an error")}return r&&r.structuredContent})
+}
+function textOf(r){return(r&&r.content&&r.content[0]&&r.content[0].text)||""}
+function openLink(url){
+  if(window.openai&&typeof window.openai.openExternal==="function"){window.openai.openExternal({href:url});return}
+  request("ui/open-link",{url:url}).catch(function(){})
+}
+function followUp(text){
+  if(window.openai&&typeof window.openai.sendFollowUpMessage==="function"){window.openai.sendFollowUpMessage({prompt:text});return}
+  request("ui/message",{role:"user",content:[{type:"text",text:text}]}).catch(function(){})
+}
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs)for(var k in attrs){if(k==="class")e.className=attrs[k];else if(k==="text")e.textContent=attrs[k];else if(k.slice(0,2)==="on")e.addEventListener(k.slice(2),attrs[k]);else e.setAttribute(k,attrs[k])}(kids||[]).forEach(function(c){if(c!=null)e.appendChild(typeof c==="string"?document.createTextNode(c):c)});return e}
+function clear(){while(root.firstChild)root.removeChild(root.firstChild)}
+function sizeNow(){var hgt=Math.ceil(document.documentElement.scrollHeight);notify("ui/notifications/size-changed",{height:hgt});if(window.openai&&window.openai.notifyIntrinsicHeight)try{window.openai.notifyIntrinsicHeight(hgt)}catch(e){}}
+if(typeof ResizeObserver!=="undefined")new ResizeObserver(sizeNow).observe(document.body);
+
+function parentBox(booking,page,reason){
+  var box=h("div",{class:"parent noprint"},[h("h2",{text:"For parents"})]);
+  if(reason)box.appendChild(h("p",{text:reason}));
+  box.appendChild(h("p",{class:"muted",text:"Optional. Practising first is always a good choice. Tutoring here is one-to-one with a real teacher, 45 minutes online, and the first step is a free assessment with no card details."}));
+  var row=h("div",{class:"row"});
+  if(booking)row.appendChild(h("button",{class:"primary",text:booking.label,onclick:function(){openLink(booking.url)}}));
+  if(page)row.appendChild(h("button",{text:page.label,onclick:function(){openLink(page.url)}}));
+  box.appendChild(row);
+  box.appendChild(h("p",{class:"muted",text:"These buttons open taleemsquare.com in your browser. Nothing about your child is sent."}));
+  return box;
+}
+
+/* ---------- skills check ---------- */
+function renderCheck(d){
+  clear();var answers={};var inputs=[];
+  root.appendChild(h("h1",{text:d.title}));
+  root.appendChild(h("p",{class:"muted",text:d.question_count+" questions. A parent or guardian can sit with the child. Skip anything they cannot do. Nothing is saved."}));
+  var lastPassage=null;
+  d.questions.forEach(function(q,i){
+    if(q.passage_id&&q.passage_id!==lastPassage){lastPassage=q.passage_id;var ps=(d.passages||[]).filter(function(p){return p.id===q.passage_id})[0];if(ps){root.appendChild(h("div",{class:"passage"},[h("strong",{text:ps.title}),h("div",{text:ps.text})]))}}
+    var box=h("div",{class:"q"},[h("div",{class:"p",text:(i+1)+". "+q.prompt})]);
+    if(q.choices){q.choices.forEach(function(c){var r=h("input",{type:"radio",name:"q"+i,value:c});r.addEventListener("change",function(){answers[i]=c});box.appendChild(h("label",{class:"opt"},[r,h("span",{text:c})]))})}
+    else{var t=h("input",{type:"text",placeholder:q.answer_format,"aria-label":"Answer to question "+(i+1)});t.addEventListener("input",function(){answers[i]=t.value});box.appendChild(t)}
+    root.appendChild(box)});
+  var err=h("p",{class:"muted"});
+  var btn=h("button",{class:"primary",text:"See the parent report",onclick:function(){
+    btn.disabled=true;btn.textContent="Checking...";
+    var arr=d.questions.map(function(_,i){return answers[i]||""});
+    callTool("check_skills_answers",{check_id:d.check_id,answers:arr}).then(function(r){render(r)}).catch(function(e){btn.disabled=false;btn.textContent="See the parent report";err.textContent="Sorry, that did not work: "+e.message})}});
+  root.appendChild(h("div",{class:"row"},[btn]));root.appendChild(err);
+  root.appendChild(h("p",{class:"muted",text:d.disclaimer}));
+}
+
+/* ---------- report ---------- */
+function renderReport(d){
+  clear();
+  root.appendChild(h("h1",{text:"Parent report: "+d.grade_label+" "+(d.subject==="math"?"math":"reading and English")}));
+  root.appendChild(h("p",{text:d.score.correct+" of "+d.score.attempted+" answered questions correct ("+d.score.percent+"%)."}));
+  d.skills.forEach(function(s){
+    var pct=s.attempted?Math.round(100*s.correct/s.attempted):0;
+    root.appendChild(h("div",{class:"card"},[h("div",{},[h("strong",{text:s.label+"  "}),h("span",{class:"pill "+s.band,text:s.band_label})]),h("div",{class:"bar"},[h("i",{style:"width:"+pct+"%"})]),h("div",{class:"muted",text:s.correct+" of "+s.attempted+" correct. "+s.advice})]))});
+  if(d.next_step_practice.length){root.appendChild(h("h2",{text:"What to do next: practise first"}));var ul=h("ul");d.next_step_practice.forEach(function(p){ul.appendChild(h("li",{text:p.suggestion}))});root.appendChild(ul);
+    var row=h("div",{class:"row noprint"});d.next_step_practice.slice(0,3).forEach(function(p){row.appendChild(h("button",{text:"Practise: "+p.topic_title,onclick:function(){callTool("practice_questions",{topic:p.topic,level:"mixed",count:6}).then(render).catch(function(){})}}))});root.appendChild(row)}
+  var row2=h("div",{class:"row noprint"});
+  row2.appendChild(h("button",{text:"Ask ChatGPT to explain this report",onclick:function(){followUp("Please explain this skills check report in plain language and suggest what to practise at home first:\n"+d.parent_report)}}));
+  row2.appendChild(h("button",{text:"Print",onclick:function(){try{window.print()}catch(e){}}}));
+  root.appendChild(row2);
+  if(d.tutoring.fits)root.appendChild(parentBox(d.tutoring.booking,d.tutoring.page,d.tutoring.reason));
+  else root.appendChild(h("p",{class:"muted",text:d.tutoring.reason}));
+  root.appendChild(h("p",{class:"muted",text:d.disclaimer}));
+}
+
+/* ---------- practice ---------- */
+function renderPractice(d){
+  clear();var idx=0,right=0,done=0;
+  root.appendChild(h("h1",{text:"Practice: "+d.topic_title}));
+  var area=h("div");root.appendChild(area);
+  function show(){
+    while(area.firstChild)area.removeChild(area.firstChild);
+    if(idx>=d.questions.length){area.appendChild(h("div",{class:"card"},[h("strong",{text:"Finished: "+right+" of "+done+" correct."}),h("p",{class:"muted",text:"Short, regular practice works best. Ask ChatGPT for a new set or a different topic any time."})]));return}
+    var q=d.questions[idx];var ans="";
+    if(q.passage_id&&(idx===0||d.questions[idx-1].passage_id!==q.passage_id)){var pp=(d.passages||[]).filter(function(x){return x.id===q.passage_id})[0];if(pp)area.appendChild(h("div",{class:"passage"},[h("strong",{text:pp.title}),h("div",{text:pp.text})]))}
+    area.appendChild(h("p",{class:"muted",text:"Question "+(idx+1)+" of "+d.questions.length+" ("+q.difficulty+")"}));
+    area.appendChild(h("div",{class:"p",text:q.prompt,style:"font-weight:600"}));
+    var input;
+    if(q.choices){q.choices.forEach(function(c){var r=h("input",{type:"radio",name:"pq"});r.addEventListener("change",function(){ans=c});area.appendChild(h("label",{class:"opt"},[r,h("span",{text:c})]))})}
+    else{input=h("input",{type:"text",placeholder:q.answer_format,"aria-label":"Your answer"});input.addEventListener("input",function(){ans=input.value});area.appendChild(input)}
+    var fb=h("div");var check=h("button",{class:"primary",text:"Check"});var next=h("button",{text:idx+1>=d.questions.length?"Finish":"Next",style:"display:none"});
+    check.addEventListener("click",function(){var a=input?input.value:ans;if(!a){fb.textContent="Type or choose an answer first.";return}
+      check.disabled=true;
+      callTool("check_answer",{question_id:q.id,answer:a}).then(function(r){done++;if(r.correct)right++;
+        fb.className="fb "+(r.correct?"ok":"no");fb.textContent="";fb.appendChild(h("div",{text:r.feedback}));
+        if(!r.correct&&r.correct_answer)fb.appendChild(h("div",{text:"Answer: "+r.correct_answer}));
+        if(r.steps&&r.steps.length){var ol=h("ol",{class:"steps"});r.steps.forEach(function(s){ol.appendChild(h("li",{text:s}))});fb.appendChild(ol)}
+        next.style.display="";check.style.display="none"}).catch(function(e){check.disabled=false;fb.textContent="Sorry, that did not work: "+e.message})});
+    next.addEventListener("click",function(){idx++;show()});
+    area.appendChild(h("div",{class:"row"},[check,next]));area.appendChild(fb);
+  }
+  show();
+}
+
+/* ---------- worksheet ---------- */
+function renderWorksheet(d){
+  clear();
+  root.appendChild(h("h1",{text:d.title}));
+  root.appendChild(h("p",{class:"muted",text:d.question_count+" questions, "+(d.paper==="a4"?"A4":"US Letter")+(d.include_answers?", answer key on its own page":", no answers")}));
+  var row=h("div",{class:"row noprint"});
+  row.appendChild(h("button",{class:"primary",text:"Open printable PDF",onclick:function(){openLink(d.pdf_url)}}));
+  row.appendChild(h("button",{text:"Open printable page",onclick:function(){openLink(d.print_url)}}));
+  root.appendChild(row);
+  var ol=h("ol");d.questions.slice(0,40).forEach(function(q){var li=h("li",{},[h("span",{text:q.prompt})]);if(q.choices)li.appendChild(h("div",{class:"muted",text:q.choices.join("   |   ")}));ol.appendChild(li)});
+  root.appendChild(ol);
+}
+
+/* ---------- tutoring options ---------- */
+function renderTutoring(d){
+  clear();
+  root.appendChild(h("h1",{text:"Support options: "+d.concern_label}));
+  root.appendChild(h("h2",{text:"Things to try at home first"}));var u1=h("ul");d.first_try_at_home.forEach(function(t){u1.appendChild(h("li",{text:t}))});root.appendChild(u1);
+  root.appendChild(h("h2",{text:"What TaleemSquare tutoring includes"}));var u2=h("ul");d.what_tutoring_includes.forEach(function(t){u2.appendChild(h("li",{text:t}))});root.appendChild(u2);
+  root.appendChild(parentBox(d.booking,d.page,null));
+}
+
+/* ---------- step-by-step solution ---------- */
+function renderSolution(d){
+  clear();
+  root.appendChild(h("h1",{text:d.description}));
+  root.appendChild(h("div",{class:"card"},[h("strong",{text:"Answer: "+d.result})]));
+  var ol=h("ol",{class:"steps"});d.steps.forEach(function(s){var li=h("li",{},[h("span",{text:s.text})]);if(s.math)li.appendChild(h("div",{class:"mathline",text:s.math}));ol.appendChild(li)});
+  root.appendChild(ol);
+}
+
+function render(d){
+  if(!d||!d.kind){return}
+  try{
+    ({skills_check:renderCheck,skills_report:renderReport,practice:renderPractice,worksheet:renderWorksheet,tutoring_options:renderTutoring,solution:renderSolution})[d.kind](d);
+  }catch(e){clear();root.appendChild(h("p",{text:"Sorry, this could not be shown."}))}
+  sizeNow();
+}
+
+request("ui/initialize",{appInfo:{name:"taleemsquare-math-reading-help",version:"1.0.0"},appCapabilities:{},protocolVersion:"2026-01-26"})
+  .then(function(){hostReady=true;notify("ui/notifications/initialized")}).catch(function(){});
+if(window.openai&&window.openai.toolOutput)render(window.openai.toolOutput);
+})();
+</script>
+</body>
+</html>

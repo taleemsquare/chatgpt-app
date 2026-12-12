@@ -1,0 +1,54 @@
+{
+  "name": "@taleemsquare/report-generator",
+  "version": "0.1.0",
+  "description": "Privacy-preserving, parent-friendly learning reports (HTML and PDF) from @taleemsquare/assessment results. Built on the device; nothing is uploaded or stored.",
+  "keywords": [
+    "report",
+    "parent-report",
+    "learning-report",
+    "pdf",
+    "assessment",
+    "education",
+    "privacy",
+    "k12",
+    "typescript"
+  ],
+  "license": "MIT",
+  "author": "TaleemSquare (https://taleemsquare.com)",
+  "homepage": "https://github.com/taleemsquare/k12-learning-tools/tree/main/packages/report-generator#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/taleemsquare/k12-learning-tools.git",
+    "directory": "packages/report-generator"
+  },
+  "bugs": {
+    "url": "https://github.com/taleemsquare/k12-learning-tools/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./pdf": {
+      "types": "./dist/pdf.d.ts",
+      "import": "./dist/pdf.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.19"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "private": true
+}

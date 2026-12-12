@@ -1,0 +1,51 @@
+{
+  "name": "@taleemsquare/assessment",
+  "version": "0.1.0",
+  "description": "Transparent, local K-12 Math and Reading skills checks with adaptive difficulty and published scoring, plus balanced parent decision tools (support checker, tutoring cost and budget calculators).",
+  "keywords": [
+    "assessment",
+    "diagnostic",
+    "skills-check",
+    "math",
+    "reading",
+    "parents",
+    "education",
+    "k12",
+    "adaptive",
+    "typescript"
+  ],
+  "license": "MIT",
+  "author": "TaleemSquare (https://taleemsquare.com)",
+  "homepage": "https://github.com/taleemsquare/k12-learning-tools/tree/main/packages/assessment#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/taleemsquare/k12-learning-tools.git",
+    "directory": "packages/assessment"
+  },
+  "bugs": {
+    "url": "https://github.com/taleemsquare/k12-learning-tools/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.19"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "private": true
+}
