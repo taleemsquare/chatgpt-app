@@ -133,5 +133,7 @@ export function start(cfg: Config = loadConfig()) {
   return server;
 }
 
-const isMain = process.argv[1] && /server\.(mjs|ts|js)$/.test(process.argv[1]);
-if (isMain && !process.env.VITEST) start();
+// Start unless running under the test runner. Hosts such as Hostinger start the entry file through a
+// wrapper, so process.argv[1] is not this file and an argv check would never call listen().
+const autoStart = !process.env.VITEST && process.env.TS_NO_AUTOSTART !== "1";
+if (autoStart) start();
