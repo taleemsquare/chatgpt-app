@@ -323,7 +323,23 @@ export function newSeed(): string {
 export interface CheckQuestion extends PublicQuestion {
   passage_id?: string;
 }
-export function findSkillsCheck(input: { grade: number; subject: Subject; country: Country; topic?: string; seed?: string }, surface: Surface = "app") {
+// A seeded check can draw the same question twice. When no seed is given, try fresh seeds until every
+// question is different (the seed is in the check_id, so grading rebuilds exactly the same questions).
+function questionKey(q: PublicQuestion): string {
+  return `${q.prompt}|${(q.choices ?? []).join("|")}`;
+}
+type SkillsCheckInput = { grade: number; subject: Subject; country: Country; topic?: string; seed?: string };
+export function findSkillsCheck(input: SkillsCheckInput, surface: Surface = "app") {
+  if (input.seed !== undefined) return findSkillsCheckOnce(input, surface);
+  let first: ReturnType<typeof findSkillsCheckOnce> | undefined;
+  for (let i = 0; i < 30; i++) {
+    const r = findSkillsCheckOnce({ ...input, seed: newSeed() }, surface);
+    if (new Set(r.questions.map(questionKey)).size === r.questions.length) return r;
+    first ??= r;
+  }
+  return first!;
+}
+function findSkillsCheckOnce(input: SkillsCheckInput, surface: Surface = "app") {
   const grade = clampGrade(input.grade);
   const spec: CheckSpec = { subject: input.subject, grade, country: input.country, topic: slug(input.topic), seed: input.seed ?? newSeed() };
   const bp = blueprintFor(spec);
